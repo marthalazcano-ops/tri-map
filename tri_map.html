@@ -1,0 +1,3531 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a93e2a61007ecbb01beec5857673b4a0 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_a93e2a61007ecbb01beec5857673b4a0" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a93e2a61007ecbb01beec5857673b4a0 = L.map(
+                "map_a93e2a61007ecbb01beec5857673b4a0",
+                {
+                    center: [37.3, -120.5],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0ea7009b81e03fad8edb2dde823bee25 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0ea7009b81e03fad8edb2dde823bee25.addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+            var circle_marker_96979268ecbe7e4caad1282799d18e88 = L.circleMarker(
+                [37.2945608, -120.5203056],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.90505, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_6f5ab350a9b660146844950bd2400e56 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b0ecdc57af1b0ee0291b29c197413e5f = $(`<div id="html_b0ecdc57af1b0ee0291b29c197413e5f" style="width: 100.0%; height: 100.0%;"><b>FINELINE INDUSTRIES LLC</b><br>Year: 2021<br>Chemical: Styrene (100-42-5)<br>Releases: 98,101 lbs</div>`)[0];
+                popup_6f5ab350a9b660146844950bd2400e56.setContent(html_b0ecdc57af1b0ee0291b29c197413e5f);
+            
+        
+
+        circle_marker_96979268ecbe7e4caad1282799d18e88.bindPopup(popup_6f5ab350a9b660146844950bd2400e56)
+        ;
+
+        
+    
+    
+            var circle_marker_614360d87a7d42ba29dd8b5eaf0fcbd4 = L.circleMarker(
+                [37.2945608, -120.5203056],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.32745, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_e57471362fc66c4de185cfe447058196 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_60af68c3e8723ce39015a5b2f955c507 = $(`<div id="html_60af68c3e8723ce39015a5b2f955c507" style="width: 100.0%; height: 100.0%;"><b>FINELINE INDUSTRIES LLC</b><br>Year: 2022<br>Chemical: Styrene (100-42-5)<br>Releases: 86,549 lbs</div>`)[0];
+                popup_e57471362fc66c4de185cfe447058196.setContent(html_60af68c3e8723ce39015a5b2f955c507);
+            
+        
+
+        circle_marker_614360d87a7d42ba29dd8b5eaf0fcbd4.bindPopup(popup_e57471362fc66c4de185cfe447058196)
+        ;
+
+        
+    
+    
+            var circle_marker_e33ddd52faac88e3c9729e97108dad95 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.29555, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_8b3cf5d0122c5fa5534f03025bd3435d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7674a3f39b7519174acd800b4ed956c5 = $(`<div id="html_7674a3f39b7519174acd800b4ed956c5" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2024<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 85,911 lbs</div>`)[0];
+                popup_8b3cf5d0122c5fa5534f03025bd3435d.setContent(html_7674a3f39b7519174acd800b4ed956c5);
+            
+        
+
+        circle_marker_e33ddd52faac88e3c9729e97108dad95.bindPopup(popup_8b3cf5d0122c5fa5534f03025bd3435d)
+        ;
+
+        
+    
+    
+            var circle_marker_354ad0f88ea960c7c5b6a85a395f0c30 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.07915, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_fb2f949b9f828f8e422ba32c1ec0dc9b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1e148d04148f846b4e7fd44838f9f47b = $(`<div id="html_1e148d04148f846b4e7fd44838f9f47b" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2021<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 81,583 lbs</div>`)[0];
+                popup_fb2f949b9f828f8e422ba32c1ec0dc9b.setContent(html_1e148d04148f846b4e7fd44838f9f47b);
+            
+        
+
+        circle_marker_354ad0f88ea960c7c5b6a85a395f0c30.bindPopup(popup_fb2f949b9f828f8e422ba32c1ec0dc9b)
+        ;
+
+        
+    
+    
+            var circle_marker_787528050220cfc9bd9f1e8c20a68d5e = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_9e5e06246d4c53693ea7a860da8cbab9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e860eb80033775a9b471f7b805bfcb09 = $(`<div id="html_e860eb80033775a9b471f7b805bfcb09" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2020<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 79,151 lbs</div>`)[0];
+                popup_9e5e06246d4c53693ea7a860da8cbab9.setContent(html_e860eb80033775a9b471f7b805bfcb09);
+            
+        
+
+        circle_marker_787528050220cfc9bd9f1e8c20a68d5e.bindPopup(popup_9e5e06246d4c53693ea7a860da8cbab9)
+        ;
+
+        
+    
+    
+            var circle_marker_510b2352c6c6a2256abecf0cb57b670f = L.circleMarker(
+                [37.25529945, -120.9971282],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_66be98acdb0543704425b416d19b5fa5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_00d30c8b6c2723fee43da97fdd7c0ce7 = $(`<div id="html_00d30c8b6c2723fee43da97fdd7c0ce7" style="width: 100.0%; height: 100.0%;"><b>SAPUTO CHEESE USA INC</b><br>Year: 2023<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 78,973 lbs</div>`)[0];
+                popup_66be98acdb0543704425b416d19b5fa5.setContent(html_00d30c8b6c2723fee43da97fdd7c0ce7);
+            
+        
+
+        circle_marker_510b2352c6c6a2256abecf0cb57b670f.bindPopup(popup_66be98acdb0543704425b416d19b5fa5)
+        ;
+
+        
+    
+    
+            var circle_marker_d4f24576b566c74d0034cbf7ee9b8f81 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_cf24d3f6ed91b8b15a73ca924a702e6a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ecbe361c1b3f7c76e9e059de6aa7868 = $(`<div id="html_9ecbe361c1b3f7c76e9e059de6aa7868" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2022<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 76,515 lbs</div>`)[0];
+                popup_cf24d3f6ed91b8b15a73ca924a702e6a.setContent(html_9ecbe361c1b3f7c76e9e059de6aa7868);
+            
+        
+
+        circle_marker_d4f24576b566c74d0034cbf7ee9b8f81.bindPopup(popup_cf24d3f6ed91b8b15a73ca924a702e6a)
+        ;
+
+        
+    
+    
+            var circle_marker_e11e703c841b38c96ad6b2b99a3b6c85 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_8cdda3e58c1d5716235adf8afd2fb3f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13714e7fd6774f3bdcc34fcabc14a590 = $(`<div id="html_13714e7fd6774f3bdcc34fcabc14a590" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2021<br>Chemical: Ammonia (7664-41-7)<br>Releases: 65,554 lbs</div>`)[0];
+                popup_8cdda3e58c1d5716235adf8afd2fb3f8.setContent(html_13714e7fd6774f3bdcc34fcabc14a590);
+            
+        
+
+        circle_marker_e11e703c841b38c96ad6b2b99a3b6c85.bindPopup(popup_8cdda3e58c1d5716235adf8afd2fb3f8)
+        ;
+
+        
+    
+    
+            var circle_marker_98aa3c52afc6fb6e59eadc99b739a7d3 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_ed86b1ca990232a1867127cd21047262 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5732b51a435971a476fb2f4ee657b69 = $(`<div id="html_b5732b51a435971a476fb2f4ee657b69" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2024<br>Chemical: Ammonia (7664-41-7)<br>Releases: 64,354 lbs</div>`)[0];
+                popup_ed86b1ca990232a1867127cd21047262.setContent(html_b5732b51a435971a476fb2f4ee657b69);
+            
+        
+
+        circle_marker_98aa3c52afc6fb6e59eadc99b739a7d3.bindPopup(popup_ed86b1ca990232a1867127cd21047262)
+        ;
+
+        
+    
+    
+            var circle_marker_da078032b092964e1b182bc4121ff506 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_ad45f2a1d2297900c1073c9bd0311689 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aacc40abf0341ff4998cdf7ce3de1d91 = $(`<div id="html_aacc40abf0341ff4998cdf7ce3de1d91" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2022<br>Chemical: Ammonia (7664-41-7)<br>Releases: 63,390 lbs</div>`)[0];
+                popup_ad45f2a1d2297900c1073c9bd0311689.setContent(html_aacc40abf0341ff4998cdf7ce3de1d91);
+            
+        
+
+        circle_marker_da078032b092964e1b182bc4121ff506.bindPopup(popup_ad45f2a1d2297900c1073c9bd0311689)
+        ;
+
+        
+    
+    
+            var circle_marker_690a3988b6ec0ee95d9af3b4a3a85027 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_f9e8f9aa1428fab7f0d733afe71eb295 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1195f3d9e50ab556f7b2376e0198cedd = $(`<div id="html_1195f3d9e50ab556f7b2376e0198cedd" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2023<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 63,374 lbs</div>`)[0];
+                popup_f9e8f9aa1428fab7f0d733afe71eb295.setContent(html_1195f3d9e50ab556f7b2376e0198cedd);
+            
+        
+
+        circle_marker_690a3988b6ec0ee95d9af3b4a3a85027.bindPopup(popup_f9e8f9aa1428fab7f0d733afe71eb295)
+        ;
+
+        
+    
+    
+            var circle_marker_fbb2642d43b743a5520a89cb88a36c93 = L.circleMarker(
+                [37.25529945, -120.9971282],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_cfedf7f16e1032ea2c7984e464321c47 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fa350f8092c7364fe235c24196263d24 = $(`<div id="html_fa350f8092c7364fe235c24196263d24" style="width: 100.0%; height: 100.0%;"><b>SAPUTO CHEESE USA INC</b><br>Year: 2022<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 63,350 lbs</div>`)[0];
+                popup_cfedf7f16e1032ea2c7984e464321c47.setContent(html_fa350f8092c7364fe235c24196263d24);
+            
+        
+
+        circle_marker_fbb2642d43b743a5520a89cb88a36c93.bindPopup(popup_cfedf7f16e1032ea2c7984e464321c47)
+        ;
+
+        
+    
+    
+            var circle_marker_2bc4461352a2f394461d0e3b46148f16 = L.circleMarker(
+                [37.2945608, -120.5203056],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_eae2af02ce49fa80545c1d0552852fd9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b4f0185a9cb571f2dcddf590c7bb2dd = $(`<div id="html_3b4f0185a9cb571f2dcddf590c7bb2dd" style="width: 100.0%; height: 100.0%;"><b>FINELINE INDUSTRIES LLC</b><br>Year: 2023<br>Chemical: Styrene (100-42-5)<br>Releases: 61,230 lbs</div>`)[0];
+                popup_eae2af02ce49fa80545c1d0552852fd9.setContent(html_3b4f0185a9cb571f2dcddf590c7bb2dd);
+            
+        
+
+        circle_marker_2bc4461352a2f394461d0e3b46148f16.bindPopup(popup_eae2af02ce49fa80545c1d0552852fd9)
+        ;
+
+        
+    
+    
+            var circle_marker_91306f4e7469b599a8e9d33fe9a66d87 = L.circleMarker(
+                [37.25529945, -120.9971282],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_57466a488b475a3334a39a2d4111f0a5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_06f637b4b31467575efbcde7d33945e9 = $(`<div id="html_06f637b4b31467575efbcde7d33945e9" style="width: 100.0%; height: 100.0%;"><b>SAPUTO CHEESE USA INC</b><br>Year: 2021<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 60,174 lbs</div>`)[0];
+                popup_57466a488b475a3334a39a2d4111f0a5.setContent(html_06f637b4b31467575efbcde7d33945e9);
+            
+        
+
+        circle_marker_91306f4e7469b599a8e9d33fe9a66d87.bindPopup(popup_57466a488b475a3334a39a2d4111f0a5)
+        ;
+
+        
+    
+    
+            var circle_marker_e0cc450bf15fa4959fd2b19416f66f99 = L.circleMarker(
+                [37.2945608, -120.5203056],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_ee04d0157187d2cee3d5c8879c106199 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_74a8618a563b5e3bab2a729d8e336f26 = $(`<div id="html_74a8618a563b5e3bab2a729d8e336f26" style="width: 100.0%; height: 100.0%;"><b>FINELINE INDUSTRIES LLC</b><br>Year: 2024<br>Chemical: Styrene (100-42-5)<br>Releases: 56,425 lbs</div>`)[0];
+                popup_ee04d0157187d2cee3d5c8879c106199.setContent(html_74a8618a563b5e3bab2a729d8e336f26);
+            
+        
+
+        circle_marker_e0cc450bf15fa4959fd2b19416f66f99.bindPopup(popup_ee04d0157187d2cee3d5c8879c106199)
+        ;
+
+        
+    
+    
+            var circle_marker_e8ecc383e304d3f3d317fcd238a86f20 = L.circleMarker(
+                [37.25529945, -120.9971282],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_86b127fa7d42e882df2501bab0a8bd53 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f2864721354e0ef4d8c4c8621c24b66f = $(`<div id="html_f2864721354e0ef4d8c4c8621c24b66f" style="width: 100.0%; height: 100.0%;"><b>SAPUTO CHEESE USA INC</b><br>Year: 2020<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 55,902 lbs</div>`)[0];
+                popup_86b127fa7d42e882df2501bab0a8bd53.setContent(html_f2864721354e0ef4d8c4c8621c24b66f);
+            
+        
+
+        circle_marker_e8ecc383e304d3f3d317fcd238a86f20.bindPopup(popup_86b127fa7d42e882df2501bab0a8bd53)
+        ;
+
+        
+    
+    
+            var circle_marker_7fe4020103a07cf19bed2ebdfd85a3b6 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_24ec7b1abc21eea39aa6ab5f34e9dd41 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b699484f52bad9807c88be2c4247a6a = $(`<div id="html_3b699484f52bad9807c88be2c4247a6a" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2023<br>Chemical: Ammonia (7664-41-7)<br>Releases: 53,873 lbs</div>`)[0];
+                popup_24ec7b1abc21eea39aa6ab5f34e9dd41.setContent(html_3b699484f52bad9807c88be2c4247a6a);
+            
+        
+
+        circle_marker_7fe4020103a07cf19bed2ebdfd85a3b6.bindPopup(popup_24ec7b1abc21eea39aa6ab5f34e9dd41)
+        ;
+
+        
+    
+    
+            var circle_marker_3a36f00edde4760440dab9cbaec3116a = L.circleMarker(
+                [37.05680751, -120.8397415],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_a820b906357537899a66441620184cc2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b904e8d1b4321fdf39b50ad553bbd305 = $(`<div id="html_b904e8d1b4321fdf39b50ad553bbd305" style="width: 100.0%; height: 100.0%;"><b>CALIFORNIA DAIRIES INC LOS BANOS</b><br>Year: 2023<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 33,914 lbs</div>`)[0];
+                popup_a820b906357537899a66441620184cc2.setContent(html_b904e8d1b4321fdf39b50ad553bbd305);
+            
+        
+
+        circle_marker_3a36f00edde4760440dab9cbaec3116a.bindPopup(popup_a820b906357537899a66441620184cc2)
+        ;
+
+        
+    
+    
+            var circle_marker_7cf9eb9e9a86c04ba4278af82e3a7f8e = L.circleMarker(
+                [37.2945608, -120.5203056],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_53c46eae2cfb03401d62831455490938 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5a9be47c290a10d3c6db4fa5a1445e41 = $(`<div id="html_5a9be47c290a10d3c6db4fa5a1445e41" style="width: 100.0%; height: 100.0%;"><b>FINELINE INDUSTRIES LLC</b><br>Year: 2020<br>Chemical: Styrene (100-42-5)<br>Releases: 32,614 lbs</div>`)[0];
+                popup_53c46eae2cfb03401d62831455490938.setContent(html_5a9be47c290a10d3c6db4fa5a1445e41);
+            
+        
+
+        circle_marker_7cf9eb9e9a86c04ba4278af82e3a7f8e.bindPopup(popup_53c46eae2cfb03401d62831455490938)
+        ;
+
+        
+    
+    
+            var circle_marker_5a8a4c7aaf9a0b768c6f0c35130bd0af = L.circleMarker(
+                [37.05680751, -120.8397415],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_ae6d1ad489f9adeb7a84646a90a623ca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_56593ea3c1d718411f844cf2ae06131b = $(`<div id="html_56593ea3c1d718411f844cf2ae06131b" style="width: 100.0%; height: 100.0%;"><b>CALIFORNIA DAIRIES INC LOS BANOS</b><br>Year: 2022<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 31,094 lbs</div>`)[0];
+                popup_ae6d1ad489f9adeb7a84646a90a623ca.setContent(html_56593ea3c1d718411f844cf2ae06131b);
+            
+        
+
+        circle_marker_5a8a4c7aaf9a0b768c6f0c35130bd0af.bindPopup(popup_ae6d1ad489f9adeb7a84646a90a623ca)
+        ;
+
+        
+    
+    
+            var circle_marker_b4da937a1b956e92306dc80fd9b87aca = L.circleMarker(
+                [37.36031904, -120.6300009],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_692ff92c3b7b1d88c48c0f2eb62b5938 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f0497fa277bf40ab95daea5616b87f5b = $(`<div id="html_f0497fa277bf40ab95daea5616b87f5b" style="width: 100.0%; height: 100.0%;"><b>DOLE PACKAGED FOODS LLC</b><br>Year: 2020<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 22,565 lbs</div>`)[0];
+                popup_692ff92c3b7b1d88c48c0f2eb62b5938.setContent(html_f0497fa277bf40ab95daea5616b87f5b);
+            
+        
+
+        circle_marker_b4da937a1b956e92306dc80fd9b87aca.bindPopup(popup_692ff92c3b7b1d88c48c0f2eb62b5938)
+        ;
+
+        
+    
+    
+            var circle_marker_bde9883302ca2e897597d1e3aa1e2dd8 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_a37235e4b976f1fb18c21911951495dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_44937931a5af5a2b7ac82d45eca52cf9 = $(`<div id="html_44937931a5af5a2b7ac82d45eca52cf9" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2020<br>Chemical: Ammonia (7664-41-7)<br>Releases: 18,397 lbs</div>`)[0];
+                popup_a37235e4b976f1fb18c21911951495dc.setContent(html_44937931a5af5a2b7ac82d45eca52cf9);
+            
+        
+
+        circle_marker_bde9883302ca2e897597d1e3aa1e2dd8.bindPopup(popup_a37235e4b976f1fb18c21911951495dc)
+        ;
+
+        
+    
+    
+            var circle_marker_1638d41008f7817e1ef14fc8b9cc74bb = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_141e31afaf8e80eaae485eec392c9862 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a77da59b234939eaecdc76923f5d0a71 = $(`<div id="html_a77da59b234939eaecdc76923f5d0a71" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2024<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 17,105 lbs</div>`)[0];
+                popup_141e31afaf8e80eaae485eec392c9862.setContent(html_a77da59b234939eaecdc76923f5d0a71);
+            
+        
+
+        circle_marker_1638d41008f7817e1ef14fc8b9cc74bb.bindPopup(popup_141e31afaf8e80eaae485eec392c9862)
+        ;
+
+        
+    
+    
+            var circle_marker_b5157c40a3248acf05585a2d06a1840c = L.circleMarker(
+                [37.05680751, -120.8397415],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_2b65348dfbd844c6634145492534e293 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7ef7fa1e87aa7c200907e93a8db4b1a9 = $(`<div id="html_7ef7fa1e87aa7c200907e93a8db4b1a9" style="width: 100.0%; height: 100.0%;"><b>CALIFORNIA DAIRIES INC LOS BANOS</b><br>Year: 2021<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 16,392 lbs</div>`)[0];
+                popup_2b65348dfbd844c6634145492534e293.setContent(html_7ef7fa1e87aa7c200907e93a8db4b1a9);
+            
+        
+
+        circle_marker_b5157c40a3248acf05585a2d06a1840c.bindPopup(popup_2b65348dfbd844c6634145492534e293)
+        ;
+
+        
+    
+    
+            var circle_marker_c0b747f9a383393a0856de706c72a311 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_5a544090ee6d642f6e6d26cab97d123d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf54432aa984023b2565a60bb4556bc3 = $(`<div id="html_cf54432aa984023b2565a60bb4556bc3" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2021<br>Chemical: Ammonia (7664-41-7)<br>Releases: 15,378 lbs</div>`)[0];
+                popup_5a544090ee6d642f6e6d26cab97d123d.setContent(html_cf54432aa984023b2565a60bb4556bc3);
+            
+        
+
+        circle_marker_c0b747f9a383393a0856de706c72a311.bindPopup(popup_5a544090ee6d642f6e6d26cab97d123d)
+        ;
+
+        
+    
+    
+            var circle_marker_6e029793f63016ec96f88eb114fa213c = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_3b143e7ed9a9cab6196d1b533e5ba421 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a34aae045fc42721d770b767f563d5d3 = $(`<div id="html_a34aae045fc42721d770b767f563d5d3" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2023<br>Chemical: Hydrogen sulfide (2148878)<br>Releases: 14,932 lbs</div>`)[0];
+                popup_3b143e7ed9a9cab6196d1b533e5ba421.setContent(html_a34aae045fc42721d770b767f563d5d3);
+            
+        
+
+        circle_marker_6e029793f63016ec96f88eb114fa213c.bindPopup(popup_3b143e7ed9a9cab6196d1b533e5ba421)
+        ;
+
+        
+    
+    
+            var circle_marker_77cfa83e419432d5aed2c3505a2640ca = L.circleMarker(
+                [37.37551566, -120.801697],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_d476562933d297c6120f8b3b1ec8ab87 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8cf79e81bcc53b72c0e4dd2a00e1c82a = $(`<div id="html_8cf79e81bcc53b72c0e4dd2a00e1c82a" style="width: 100.0%; height: 100.0%;"><b>E & J GALLO WINERY</b><br>Year: 2021<br>Chemical: Ammonia (7664-41-7)<br>Releases: 14,337 lbs</div>`)[0];
+                popup_d476562933d297c6120f8b3b1ec8ab87.setContent(html_8cf79e81bcc53b72c0e4dd2a00e1c82a);
+            
+        
+
+        circle_marker_77cfa83e419432d5aed2c3505a2640ca.bindPopup(popup_d476562933d297c6120f8b3b1ec8ab87)
+        ;
+
+        
+    
+    
+            var circle_marker_5b573cd2b96a7fed0e5b8b8fd1c1cccd = L.circleMarker(
+                [37.05680751, -120.8397415],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_f10abd39fdc5b813b1de40ab3e3f8344 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ff79fc3f73e0fcd1505e3745d1d40fba = $(`<div id="html_ff79fc3f73e0fcd1505e3745d1d40fba" style="width: 100.0%; height: 100.0%;"><b>CALIFORNIA DAIRIES INC LOS BANOS</b><br>Year: 2020<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 13,671 lbs</div>`)[0];
+                popup_f10abd39fdc5b813b1de40ab3e3f8344.setContent(html_ff79fc3f73e0fcd1505e3745d1d40fba);
+            
+        
+
+        circle_marker_5b573cd2b96a7fed0e5b8b8fd1c1cccd.bindPopup(popup_f10abd39fdc5b813b1de40ab3e3f8344)
+        ;
+
+        
+    
+    
+            var circle_marker_e1516241684ed315efb110929a82bcda = L.circleMarker(
+                [37.36031904, -120.6300009],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_d1607ec85c70417734d0768f0a4d1c35 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c1a598b334be44fc549b8e9bee254c0c = $(`<div id="html_c1a598b334be44fc549b8e9bee254c0c" style="width: 100.0%; height: 100.0%;"><b>DOLE PACKAGED FOODS LLC</b><br>Year: 2021<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 12,553 lbs</div>`)[0];
+                popup_d1607ec85c70417734d0768f0a4d1c35.setContent(html_c1a598b334be44fc549b8e9bee254c0c);
+            
+        
+
+        circle_marker_e1516241684ed315efb110929a82bcda.bindPopup(popup_d1607ec85c70417734d0768f0a4d1c35)
+        ;
+
+        
+    
+    
+            var circle_marker_a4b405e00d2d9e236a98122f5218232c = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_7ee6ea1471f62bb338aa8cd11003f3f2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e1744b0ae157783bad809a7641e1cc8e = $(`<div id="html_e1744b0ae157783bad809a7641e1cc8e" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2024<br>Chemical: Ammonia (7664-41-7)<br>Releases: 10,940 lbs</div>`)[0];
+                popup_7ee6ea1471f62bb338aa8cd11003f3f2.setContent(html_e1744b0ae157783bad809a7641e1cc8e);
+            
+        
+
+        circle_marker_a4b405e00d2d9e236a98122f5218232c.bindPopup(popup_7ee6ea1471f62bb338aa8cd11003f3f2)
+        ;
+
+        
+    
+    
+            var circle_marker_b0616042c968b271b59e842c25a8fe5f = L.circleMarker(
+                [37.05680751, -120.8397415],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_d35f9cf4580cbc80e2c035f0cc030a67 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_16b3e41659267eb60a1aaf015792e9e8 = $(`<div id="html_16b3e41659267eb60a1aaf015792e9e8" style="width: 100.0%; height: 100.0%;"><b>CALIFORNIA DAIRIES INC LOS BANOS</b><br>Year: 2024<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 10,852 lbs</div>`)[0];
+                popup_d35f9cf4580cbc80e2c035f0cc030a67.setContent(html_16b3e41659267eb60a1aaf015792e9e8);
+            
+        
+
+        circle_marker_b0616042c968b271b59e842c25a8fe5f.bindPopup(popup_d35f9cf4580cbc80e2c035f0cc030a67)
+        ;
+
+        
+    
+    
+            var circle_marker_5340c46e8c523b91e420e283d77def35 = L.circleMarker(
+                [37.31624929, -120.512636],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_16998f7baa70336cfda337d8d82cf194 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_43d3ed904f7cd7cccfd6bf28ede8812c = $(`<div id="html_43d3ed904f7cd7cccfd6bf28ede8812c" style="width: 100.0%; height: 100.0%;"><b>GREIF PACKAGING LLC</b><br>Year: 2020<br>Chemical: Certain glycol ethers (N230)<br>Releases: 10,833 lbs</div>`)[0];
+                popup_16998f7baa70336cfda337d8d82cf194.setContent(html_43d3ed904f7cd7cccfd6bf28ede8812c);
+            
+        
+
+        circle_marker_5340c46e8c523b91e420e283d77def35.bindPopup(popup_16998f7baa70336cfda337d8d82cf194)
+        ;
+
+        
+    
+    
+            var circle_marker_bc299b7ceaa70d99eb5c7becf0bf88a8 = L.circleMarker(
+                [37.37551566, -120.801697],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_ca9d6a5dac1f182f96763df268728fe2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5da5ac5962bada5e74b03139faa03d0e = $(`<div id="html_5da5ac5962bada5e74b03139faa03d0e" style="width: 100.0%; height: 100.0%;"><b>E & J GALLO WINERY</b><br>Year: 2023<br>Chemical: Ammonia (7664-41-7)<br>Releases: 10,775 lbs</div>`)[0];
+                popup_ca9d6a5dac1f182f96763df268728fe2.setContent(html_5da5ac5962bada5e74b03139faa03d0e);
+            
+        
+
+        circle_marker_bc299b7ceaa70d99eb5c7becf0bf88a8.bindPopup(popup_ca9d6a5dac1f182f96763df268728fe2)
+        ;
+
+        
+    
+    
+            var circle_marker_233a842bffa6bb73bcacdeb70b32c92f = L.circleMarker(
+                [37.31624929, -120.512636],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_c9e47443eb7ce01b931817f0311948f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_344015de6c2206b57fe4b8f8a8c74c79 = $(`<div id="html_344015de6c2206b57fe4b8f8a8c74c79" style="width: 100.0%; height: 100.0%;"><b>GREIF PACKAGING LLC</b><br>Year: 2023<br>Chemical: Certain glycol ethers (N230)<br>Releases: 10,071 lbs</div>`)[0];
+                popup_c9e47443eb7ce01b931817f0311948f1.setContent(html_344015de6c2206b57fe4b8f8a8c74c79);
+            
+        
+
+        circle_marker_233a842bffa6bb73bcacdeb70b32c92f.bindPopup(popup_c9e47443eb7ce01b931817f0311948f1)
+        ;
+
+        
+    
+    
+            var circle_marker_9b61d01f0d579b6ae0919568c2a337e6 = L.circleMarker(
+                [37.33594557, -120.6018945],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_8abafa9ef33ee841f0e71afa0adf4a64 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c991ad0e69e3e123c43d94b97eafa689 = $(`<div id="html_c991ad0e69e3e123c43d94b97eafa689" style="width: 100.0%; height: 100.0%;"><b>MB SPORTS</b><br>Year: 2022<br>Chemical: Styrene (100-42-5)<br>Releases: 8,306 lbs</div>`)[0];
+                popup_8abafa9ef33ee841f0e71afa0adf4a64.setContent(html_c991ad0e69e3e123c43d94b97eafa689);
+            
+        
+
+        circle_marker_9b61d01f0d579b6ae0919568c2a337e6.bindPopup(popup_8abafa9ef33ee841f0e71afa0adf4a64)
+        ;
+
+        
+    
+    
+            var circle_marker_863923988cd6eb3d0847e333a20cbb5f = L.circleMarker(
+                [37.33594557, -120.6018945],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_9fd768af49510159411f5e15bfb766fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1a031c256cedee53faf9fe75af3d63b2 = $(`<div id="html_1a031c256cedee53faf9fe75af3d63b2" style="width: 100.0%; height: 100.0%;"><b>MB SPORTS</b><br>Year: 2023<br>Chemical: Styrene (100-42-5)<br>Releases: 7,481 lbs</div>`)[0];
+                popup_9fd768af49510159411f5e15bfb766fa.setContent(html_1a031c256cedee53faf9fe75af3d63b2);
+            
+        
+
+        circle_marker_863923988cd6eb3d0847e333a20cbb5f.bindPopup(popup_9fd768af49510159411f5e15bfb766fa)
+        ;
+
+        
+    
+    
+            var circle_marker_6cb2423f1f4e3c7c719be11d3554e3eb = L.circleMarker(
+                [37.25529945, -120.9971282],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_a0ab934c67848989dfe619473e76faea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a0a8274ad8d111acad9d9a228fb4d698 = $(`<div id="html_a0a8274ad8d111acad9d9a228fb4d698" style="width: 100.0%; height: 100.0%;"><b>SAPUTO CHEESE USA INC</b><br>Year: 2024<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 6,648 lbs</div>`)[0];
+                popup_a0ab934c67848989dfe619473e76faea.setContent(html_a0a8274ad8d111acad9d9a228fb4d698);
+            
+        
+
+        circle_marker_6cb2423f1f4e3c7c719be11d3554e3eb.bindPopup(popup_a0ab934c67848989dfe619473e76faea)
+        ;
+
+        
+    
+    
+            var circle_marker_38a7edf70a1617f3c4bfcf97927d998c = L.circleMarker(
+                [37.31640154, -120.5077934],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_b7d09851d8b7a9ee9d5df50b1f21ce4f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bab37d6846b6e7eb08e0129c6b8c82e3 = $(`<div id="html_bab37d6846b6e7eb08e0129c6b8c82e3" style="width: 100.0%; height: 100.0%;"><b>QG PRINTING II LLC</b><br>Year: 2020<br>Chemical: Certain glycol ethers (N230)<br>Releases: 6,128 lbs</div>`)[0];
+                popup_b7d09851d8b7a9ee9d5df50b1f21ce4f.setContent(html_bab37d6846b6e7eb08e0129c6b8c82e3);
+            
+        
+
+        circle_marker_38a7edf70a1617f3c4bfcf97927d998c.bindPopup(popup_b7d09851d8b7a9ee9d5df50b1f21ce4f)
+        ;
+
+        
+    
+    
+            var circle_marker_bf7b234abbb6a8a84463813978041e1f = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_f01c82d9557b218fa0a66222541facd2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1fffa2e92e0a360633edcf100ee6bd95 = $(`<div id="html_1fffa2e92e0a360633edcf100ee6bd95" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2020<br>Chemical: Ammonia (7664-41-7)<br>Releases: 5,486 lbs</div>`)[0];
+                popup_f01c82d9557b218fa0a66222541facd2.setContent(html_1fffa2e92e0a360633edcf100ee6bd95);
+            
+        
+
+        circle_marker_bf7b234abbb6a8a84463813978041e1f.bindPopup(popup_f01c82d9557b218fa0a66222541facd2)
+        ;
+
+        
+    
+    
+            var circle_marker_08052571094fbebe35950ff3741b8860 = L.circleMarker(
+                [37.33594557, -120.6018945],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_acb39651fd191ee8dc70947bab1a7d8a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e90bd467ff840587b5437855f9c0ccae = $(`<div id="html_e90bd467ff840587b5437855f9c0ccae" style="width: 100.0%; height: 100.0%;"><b>MB SPORTS</b><br>Year: 2024<br>Chemical: Styrene (100-42-5)<br>Releases: 5,407 lbs</div>`)[0];
+                popup_acb39651fd191ee8dc70947bab1a7d8a.setContent(html_e90bd467ff840587b5437855f9c0ccae);
+            
+        
+
+        circle_marker_08052571094fbebe35950ff3741b8860.bindPopup(popup_acb39651fd191ee8dc70947bab1a7d8a)
+        ;
+
+        
+    
+    
+            var circle_marker_5c02e0e1e81716eea145708bbef9c526 = L.circleMarker(
+                [37.37551566, -120.801697],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_927fcb76b8981353d3a59f43338b16f0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b6ed92185d096a4ceb17fa39f3070f91 = $(`<div id="html_b6ed92185d096a4ceb17fa39f3070f91" style="width: 100.0%; height: 100.0%;"><b>E & J GALLO WINERY</b><br>Year: 2020<br>Chemical: Ammonia (7664-41-7)<br>Releases: 5,310 lbs</div>`)[0];
+                popup_927fcb76b8981353d3a59f43338b16f0.setContent(html_b6ed92185d096a4ceb17fa39f3070f91);
+            
+        
+
+        circle_marker_5c02e0e1e81716eea145708bbef9c526.bindPopup(popup_927fcb76b8981353d3a59f43338b16f0)
+        ;
+
+        
+    
+    
+            var circle_marker_2565cb9d4bbc1b9765fa405b2c0ceb07 = L.circleMarker(
+                [37.31624929, -120.512636],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_1367a8f3e5a803e171fa91f64dbf2aa7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_346f526d7266ab6a3e371d29b650086c = $(`<div id="html_346f526d7266ab6a3e371d29b650086c" style="width: 100.0%; height: 100.0%;"><b>GREIF PACKAGING LLC</b><br>Year: 2021<br>Chemical: Certain glycol ethers (N230)<br>Releases: 4,930 lbs</div>`)[0];
+                popup_1367a8f3e5a803e171fa91f64dbf2aa7.setContent(html_346f526d7266ab6a3e371d29b650086c);
+            
+        
+
+        circle_marker_2565cb9d4bbc1b9765fa405b2c0ceb07.bindPopup(popup_1367a8f3e5a803e171fa91f64dbf2aa7)
+        ;
+
+        
+    
+    
+            var circle_marker_44ecbdc32a0cd20ee40b6cff1fed6ec6 = L.circleMarker(
+                [37.31640154, -120.5077934],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_65efe9facc19ff21f43ff04a40200645 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0c92c2548115373388b085796be332a8 = $(`<div id="html_0c92c2548115373388b085796be332a8" style="width: 100.0%; height: 100.0%;"><b>QG PRINTING II LLC</b><br>Year: 2020<br>Chemical: Ethylene glycol (107-21-1)<br>Releases: 4,512 lbs</div>`)[0];
+                popup_65efe9facc19ff21f43ff04a40200645.setContent(html_0c92c2548115373388b085796be332a8);
+            
+        
+
+        circle_marker_44ecbdc32a0cd20ee40b6cff1fed6ec6.bindPopup(popup_65efe9facc19ff21f43ff04a40200645)
+        ;
+
+        
+    
+    
+            var circle_marker_bea6d8f22e56eef1fe13dc07728587e1 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_ed5f5bfed4ce0fec61628e735fc9694c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_058bdd8159feade9643631d16d47d327 = $(`<div id="html_058bdd8159feade9643631d16d47d327" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2022<br>Chemical: Peracetic acid (79-21-0)<br>Releases: 4,170 lbs</div>`)[0];
+                popup_ed5f5bfed4ce0fec61628e735fc9694c.setContent(html_058bdd8159feade9643631d16d47d327);
+            
+        
+
+        circle_marker_bea6d8f22e56eef1fe13dc07728587e1.bindPopup(popup_ed5f5bfed4ce0fec61628e735fc9694c)
+        ;
+
+        
+    
+    
+            var circle_marker_93177e1265044f80ead95386cb1ec203 = L.circleMarker(
+                [37.31640154, -120.5077934],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_a20c4bfef96947079d9c2f25cd2c4fc2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_623713a662f14e3e7e90672a4b2719e5 = $(`<div id="html_623713a662f14e3e7e90672a4b2719e5" style="width: 100.0%; height: 100.0%;"><b>QG PRINTING II LLC</b><br>Year: 2021<br>Chemical: Certain glycol ethers (N230)<br>Releases: 4,169 lbs</div>`)[0];
+                popup_a20c4bfef96947079d9c2f25cd2c4fc2.setContent(html_623713a662f14e3e7e90672a4b2719e5);
+            
+        
+
+        circle_marker_93177e1265044f80ead95386cb1ec203.bindPopup(popup_a20c4bfef96947079d9c2f25cd2c4fc2)
+        ;
+
+        
+    
+    
+            var circle_marker_db204ce22c5d0c8629f26b3e17196d27 = L.circleMarker(
+                [37.36031904, -120.6300009],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_fd87b0c242eebefd442afda75d8ced06 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0bc5ac7ce42bfe6b6c6ee2179856e223 = $(`<div id="html_0bc5ac7ce42bfe6b6c6ee2179856e223" style="width: 100.0%; height: 100.0%;"><b>DOLE PACKAGED FOODS LLC</b><br>Year: 2022<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 4,024 lbs</div>`)[0];
+                popup_fd87b0c242eebefd442afda75d8ced06.setContent(html_0bc5ac7ce42bfe6b6c6ee2179856e223);
+            
+        
+
+        circle_marker_db204ce22c5d0c8629f26b3e17196d27.bindPopup(popup_fd87b0c242eebefd442afda75d8ced06)
+        ;
+
+        
+    
+    
+            var circle_marker_9e2a8c242f390c28cfec3f9381e4e3a3 = L.circleMarker(
+                [37.31640154, -120.5077934],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_52cf6ec94f36024d118bf20cbdf0b2da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_38e693d790389be574578a960871ebef = $(`<div id="html_38e693d790389be574578a960871ebef" style="width: 100.0%; height: 100.0%;"><b>QG PRINTING II LLC</b><br>Year: 2022<br>Chemical: Certain glycol ethers (N230)<br>Releases: 4,003 lbs</div>`)[0];
+                popup_52cf6ec94f36024d118bf20cbdf0b2da.setContent(html_38e693d790389be574578a960871ebef);
+            
+        
+
+        circle_marker_9e2a8c242f390c28cfec3f9381e4e3a3.bindPopup(popup_52cf6ec94f36024d118bf20cbdf0b2da)
+        ;
+
+        
+    
+    
+            var circle_marker_37c07503e76b3ede11d0e1e1e1a1a953 = L.circleMarker(
+                [37.25529945, -120.9971282],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_32e2f8efb7f74f1ace86263719b4b1ef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_457ac477fb7f8871b7a8772dcec6c135 = $(`<div id="html_457ac477fb7f8871b7a8772dcec6c135" style="width: 100.0%; height: 100.0%;"><b>SAPUTO CHEESE USA INC</b><br>Year: 2022<br>Chemical: Nitric acid (7697-37-2)<br>Releases: 3,731 lbs</div>`)[0];
+                popup_32e2f8efb7f74f1ace86263719b4b1ef.setContent(html_457ac477fb7f8871b7a8772dcec6c135);
+            
+        
+
+        circle_marker_37c07503e76b3ede11d0e1e1e1a1a953.bindPopup(popup_32e2f8efb7f74f1ace86263719b4b1ef)
+        ;
+
+        
+    
+    
+            var circle_marker_9f9adcd7b57a4742df72399dd1433b1c = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_b711f192b2fe7c15b623d3bfcfb93d42 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_60d858a73c4f90f0b5abb2ccda9741ab = $(`<div id="html_60d858a73c4f90f0b5abb2ccda9741ab" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2024<br>Chemical: Peracetic acid (79-21-0)<br>Releases: 3,573 lbs</div>`)[0];
+                popup_b711f192b2fe7c15b623d3bfcfb93d42.setContent(html_60d858a73c4f90f0b5abb2ccda9741ab);
+            
+        
+
+        circle_marker_9f9adcd7b57a4742df72399dd1433b1c.bindPopup(popup_b711f192b2fe7c15b623d3bfcfb93d42)
+        ;
+
+        
+    
+    
+            var circle_marker_9752548f5925c2efa39f4e264c5a9273 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_97b345b2bd9b73304c8e8f1c7265ae14 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_653900bbc023e6d77984f49c7dd0c687 = $(`<div id="html_653900bbc023e6d77984f49c7dd0c687" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2020<br>Chemical: Peracetic acid (79-21-0)<br>Releases: 3,564 lbs</div>`)[0];
+                popup_97b345b2bd9b73304c8e8f1c7265ae14.setContent(html_653900bbc023e6d77984f49c7dd0c687);
+            
+        
+
+        circle_marker_9752548f5925c2efa39f4e264c5a9273.bindPopup(popup_97b345b2bd9b73304c8e8f1c7265ae14)
+        ;
+
+        
+    
+    
+            var circle_marker_989ee9a1cf9540c7bbcc6c78889b6cf7 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_024dc766148dbb321e795ad5331f56a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f05e837761c8ec1468ef5745418698d1 = $(`<div id="html_f05e837761c8ec1468ef5745418698d1" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2023<br>Chemical: Peracetic acid (79-21-0)<br>Releases: 3,548 lbs</div>`)[0];
+                popup_024dc766148dbb321e795ad5331f56a8.setContent(html_f05e837761c8ec1468ef5745418698d1);
+            
+        
+
+        circle_marker_989ee9a1cf9540c7bbcc6c78889b6cf7.bindPopup(popup_024dc766148dbb321e795ad5331f56a8)
+        ;
+
+        
+    
+    
+            var circle_marker_021c4937ef96b40cac1864bb03cdb883 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_547639b18e3e86b2b66b5bfda4655a77 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_96a455ef7c7c3bb47f0dab11e90dcd77 = $(`<div id="html_96a455ef7c7c3bb47f0dab11e90dcd77" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2023<br>Chemical: Ammonia (7664-41-7)<br>Releases: 3,537 lbs</div>`)[0];
+                popup_547639b18e3e86b2b66b5bfda4655a77.setContent(html_96a455ef7c7c3bb47f0dab11e90dcd77);
+            
+        
+
+        circle_marker_021c4937ef96b40cac1864bb03cdb883.bindPopup(popup_547639b18e3e86b2b66b5bfda4655a77)
+        ;
+
+        
+    
+    
+            var circle_marker_2fa66d8ec5ed18a8bc912435d91b8c01 = L.circleMarker(
+                [37.37551566, -120.801697],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_1bfdd1d4443161108e32083200221457 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_047066270eff721be169071a6665b7e2 = $(`<div id="html_047066270eff721be169071a6665b7e2" style="width: 100.0%; height: 100.0%;"><b>E & J GALLO WINERY</b><br>Year: 2024<br>Chemical: Ammonia (7664-41-7)<br>Releases: 3,027 lbs</div>`)[0];
+                popup_1bfdd1d4443161108e32083200221457.setContent(html_047066270eff721be169071a6665b7e2);
+            
+        
+
+        circle_marker_2fa66d8ec5ed18a8bc912435d91b8c01.bindPopup(popup_1bfdd1d4443161108e32083200221457)
+        ;
+
+        
+    
+    
+            var circle_marker_8cc11366b01241bff8ad5f656306feae = L.circleMarker(
+                [37.3830447, -120.5592957],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_e584943dcdb266f257bf3ce454af7299 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e17382b5fc4e14388a2ff192c89ce374 = $(`<div id="html_e17382b5fc4e14388a2ff192c89ce374" style="width: 100.0%; height: 100.0%;"><b>ATWATER FEDERAL PRISON</b><br>Year: 2023<br>Chemical: Lead (7439-92-1)<br>Releases: 2,892 lbs</div>`)[0];
+                popup_e584943dcdb266f257bf3ce454af7299.setContent(html_e17382b5fc4e14388a2ff192c89ce374);
+            
+        
+
+        circle_marker_8cc11366b01241bff8ad5f656306feae.bindPopup(popup_e584943dcdb266f257bf3ce454af7299)
+        ;
+
+        
+    
+    
+            var circle_marker_01bcef96d7db03354f1d552749845e4c = L.circleMarker(
+                [37.25529945, -120.9971282],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_ae8f0e6b3889c0b9103baa93c215b57a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7fc5dc22524100ac9d02a7057d9f2d9d = $(`<div id="html_7fc5dc22524100ac9d02a7057d9f2d9d" style="width: 100.0%; height: 100.0%;"><b>SAPUTO CHEESE USA INC</b><br>Year: 2021<br>Chemical: Nitric acid (7697-37-2)<br>Releases: 2,803 lbs</div>`)[0];
+                popup_ae8f0e6b3889c0b9103baa93c215b57a.setContent(html_7fc5dc22524100ac9d02a7057d9f2d9d);
+            
+        
+
+        circle_marker_01bcef96d7db03354f1d552749845e4c.bindPopup(popup_ae8f0e6b3889c0b9103baa93c215b57a)
+        ;
+
+        
+    
+    
+            var circle_marker_19b914d39413ba5cb4ef9de6ee670be4 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_533d76e361e0fe5e6f0a3d68aaeb0839 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f2d7929a892d438e424e0dcb865d11c0 = $(`<div id="html_f2d7929a892d438e424e0dcb865d11c0" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2021<br>Chemical: Peracetic acid (79-21-0)<br>Releases: 2,551 lbs</div>`)[0];
+                popup_533d76e361e0fe5e6f0a3d68aaeb0839.setContent(html_f2d7929a892d438e424e0dcb865d11c0);
+            
+        
+
+        circle_marker_19b914d39413ba5cb4ef9de6ee670be4.bindPopup(popup_533d76e361e0fe5e6f0a3d68aaeb0839)
+        ;
+
+        
+    
+    
+            var circle_marker_0a4caaec829a9b40a328a355e24d4dca = L.circleMarker(
+                [37.37551566, -120.801697],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_825ce52a32d4e09d73ea45e17e661e11 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_076bb2588ecc04167e5ddb6d58b41253 = $(`<div id="html_076bb2588ecc04167e5ddb6d58b41253" style="width: 100.0%; height: 100.0%;"><b>E & J GALLO WINERY</b><br>Year: 2022<br>Chemical: Ammonia (7664-41-7)<br>Releases: 2,447 lbs</div>`)[0];
+                popup_825ce52a32d4e09d73ea45e17e661e11.setContent(html_076bb2588ecc04167e5ddb6d58b41253);
+            
+        
+
+        circle_marker_0a4caaec829a9b40a328a355e24d4dca.bindPopup(popup_825ce52a32d4e09d73ea45e17e661e11)
+        ;
+
+        
+    
+    
+            var circle_marker_660ebd44f2bbee24f62f236edca766ca = L.circleMarker(
+                [37.36031904, -120.6300009],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_42fcdbc8e66aa73d6f5d1d9e074826d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_741785ab99cbad7aa36dca414a6089cf = $(`<div id="html_741785ab99cbad7aa36dca414a6089cf" style="width: 100.0%; height: 100.0%;"><b>DOLE PACKAGED FOODS LLC</b><br>Year: 2024<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 2,179 lbs</div>`)[0];
+                popup_42fcdbc8e66aa73d6f5d1d9e074826d5.setContent(html_741785ab99cbad7aa36dca414a6089cf);
+            
+        
+
+        circle_marker_660ebd44f2bbee24f62f236edca766ca.bindPopup(popup_42fcdbc8e66aa73d6f5d1d9e074826d5)
+        ;
+
+        
+    
+    
+            var circle_marker_05be4147d3a1bc0370a2e5b099f9584f = L.circleMarker(
+                [37.31624929, -120.512636],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_d13840be01d898eb04f844666fd75ef1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e67515e7fe6be6a37c9793c91c63629c = $(`<div id="html_e67515e7fe6be6a37c9793c91c63629c" style="width: 100.0%; height: 100.0%;"><b>GREIF PACKAGING LLC</b><br>Year: 2024<br>Chemical: Certain glycol ethers (N230)<br>Releases: 2,115 lbs</div>`)[0];
+                popup_d13840be01d898eb04f844666fd75ef1.setContent(html_e67515e7fe6be6a37c9793c91c63629c);
+            
+        
+
+        circle_marker_05be4147d3a1bc0370a2e5b099f9584f.bindPopup(popup_d13840be01d898eb04f844666fd75ef1)
+        ;
+
+        
+    
+    
+            var circle_marker_896e333f67503298c816938ef5cdcf18 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_f62fc8ffeaf21998ff1edd5f6cca7178 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f7adedbdd99c7e1d2e7edaaa273bdffd = $(`<div id="html_f7adedbdd99c7e1d2e7edaaa273bdffd" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2024<br>Chemical: Hydrogen sulfide (2148878)<br>Releases: 2,108 lbs</div>`)[0];
+                popup_f62fc8ffeaf21998ff1edd5f6cca7178.setContent(html_f7adedbdd99c7e1d2e7edaaa273bdffd);
+            
+        
+
+        circle_marker_896e333f67503298c816938ef5cdcf18.bindPopup(popup_f62fc8ffeaf21998ff1edd5f6cca7178)
+        ;
+
+        
+    
+    
+            var circle_marker_a0164a75a6c002dc5667bdd8860f81ad = L.circleMarker(
+                [37.36031904, -120.6300009],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_8e49ce4857b495cd01aefe6033038b14 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d85f01d1ca911e06e70a3d4c838685b5 = $(`<div id="html_d85f01d1ca911e06e70a3d4c838685b5" style="width: 100.0%; height: 100.0%;"><b>DOLE PACKAGED FOODS LLC</b><br>Year: 2023<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 2,007 lbs</div>`)[0];
+                popup_8e49ce4857b495cd01aefe6033038b14.setContent(html_d85f01d1ca911e06e70a3d4c838685b5);
+            
+        
+
+        circle_marker_a0164a75a6c002dc5667bdd8860f81ad.bindPopup(popup_8e49ce4857b495cd01aefe6033038b14)
+        ;
+
+        
+    
+    
+            var circle_marker_e15828249c47bb6d61e2ef5da21c9c6f = L.circleMarker(
+                [37.31624929, -120.512636],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_28dcf3bf24855861682b987633fbb742 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d569b54b22f677c80cc081cadfe3bd5f = $(`<div id="html_d569b54b22f677c80cc081cadfe3bd5f" style="width: 100.0%; height: 100.0%;"><b>GREIF PACKAGING LLC</b><br>Year: 2022<br>Chemical: Certain glycol ethers (N230)<br>Releases: 1,760 lbs</div>`)[0];
+                popup_28dcf3bf24855861682b987633fbb742.setContent(html_d569b54b22f677c80cc081cadfe3bd5f);
+            
+        
+
+        circle_marker_e15828249c47bb6d61e2ef5da21c9c6f.bindPopup(popup_28dcf3bf24855861682b987633fbb742)
+        ;
+
+        
+    
+    
+            var circle_marker_77d84d206df965350358b5c930b7c839 = L.circleMarker(
+                [37.25529945, -120.9971282],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_717db515371d88aa0f863305b8b74b9a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7eb1d853081f1fa2e25c7e3b0836ac79 = $(`<div id="html_7eb1d853081f1fa2e25c7e3b0836ac79" style="width: 100.0%; height: 100.0%;"><b>SAPUTO CHEESE USA INC</b><br>Year: 2023<br>Chemical: Nitric acid (7697-37-2)<br>Releases: 1,569 lbs</div>`)[0];
+                popup_717db515371d88aa0f863305b8b74b9a.setContent(html_7eb1d853081f1fa2e25c7e3b0836ac79);
+            
+        
+
+        circle_marker_77d84d206df965350358b5c930b7c839.bindPopup(popup_717db515371d88aa0f863305b8b74b9a)
+        ;
+
+        
+    
+    
+            var circle_marker_6280be784082d2e78b62dc621ca8ca9b = L.circleMarker(
+                [37.10820502, -120.9391526],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_0d47aac9f1526ffb2fa7f2e9437dc5a9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_086661757db7214bc429658321134915 = $(`<div id="html_086661757db7214bc429658321134915" style="width: 100.0%; height: 100.0%;"><b>INGOMAR PACKING</b><br>Year: 2023<br>Chemical: Ammonia (7664-41-7)<br>Releases: 1,552 lbs</div>`)[0];
+                popup_0d47aac9f1526ffb2fa7f2e9437dc5a9.setContent(html_086661757db7214bc429658321134915);
+            
+        
+
+        circle_marker_6280be784082d2e78b62dc621ca8ca9b.bindPopup(popup_0d47aac9f1526ffb2fa7f2e9437dc5a9)
+        ;
+
+        
+    
+    
+            var circle_marker_4e0f15af02c9ba020fb7b2cbd6512c45 = L.circleMarker(
+                [37.3830447, -120.5592957],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_9826a630233ea948b6d637d695a30f4d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3acb1e0c17d2b09e8b0396930c75607c = $(`<div id="html_3acb1e0c17d2b09e8b0396930c75607c" style="width: 100.0%; height: 100.0%;"><b>ATWATER FEDERAL PRISON</b><br>Year: 2024<br>Chemical: Lead (7439-92-1)<br>Releases: 1,532 lbs</div>`)[0];
+                popup_9826a630233ea948b6d637d695a30f4d.setContent(html_3acb1e0c17d2b09e8b0396930c75607c);
+            
+        
+
+        circle_marker_4e0f15af02c9ba020fb7b2cbd6512c45.bindPopup(popup_9826a630233ea948b6d637d695a30f4d)
+        ;
+
+        
+    
+    
+            var circle_marker_afbb4c69486e3c3f2781528da504be03 = L.circleMarker(
+                [37.3830447, -120.5592957],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_c5acacb043f2614acace9087281ce968 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c694b3160f8f75c9670c40ad087ddf51 = $(`<div id="html_c694b3160f8f75c9670c40ad087ddf51" style="width: 100.0%; height: 100.0%;"><b>ATWATER FEDERAL PRISON</b><br>Year: 2022<br>Chemical: Lead (7439-92-1)<br>Releases: 1,443 lbs</div>`)[0];
+                popup_c5acacb043f2614acace9087281ce968.setContent(html_c694b3160f8f75c9670c40ad087ddf51);
+            
+        
+
+        circle_marker_afbb4c69486e3c3f2781528da504be03.bindPopup(popup_c5acacb043f2614acace9087281ce968)
+        ;
+
+        
+    
+    
+            var circle_marker_d2dec54fcefadebb18bf17385bfe448b = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_ebd7b9347fdd898d459855f53a890e36 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_436bc62262360c9e4bada39ee49ea419 = $(`<div id="html_436bc62262360c9e4bada39ee49ea419" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2024<br>Chemical: Certain glycol ethers (N230)<br>Releases: 1,439 lbs</div>`)[0];
+                popup_ebd7b9347fdd898d459855f53a890e36.setContent(html_436bc62262360c9e4bada39ee49ea419);
+            
+        
+
+        circle_marker_d2dec54fcefadebb18bf17385bfe448b.bindPopup(popup_ebd7b9347fdd898d459855f53a890e36)
+        ;
+
+        
+    
+    
+            var circle_marker_be7b0c9fcfd0ee2e814cfc9a405ac553 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_d3fdac5aed24bd1982de28e280b9bf44 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4a7880d38d97180a3625a7ce9861105d = $(`<div id="html_4a7880d38d97180a3625a7ce9861105d" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2022<br>Chemical: Certain glycol ethers (N230)<br>Releases: 1,403 lbs</div>`)[0];
+                popup_d3fdac5aed24bd1982de28e280b9bf44.setContent(html_4a7880d38d97180a3625a7ce9861105d);
+            
+        
+
+        circle_marker_be7b0c9fcfd0ee2e814cfc9a405ac553.bindPopup(popup_d3fdac5aed24bd1982de28e280b9bf44)
+        ;
+
+        
+    
+    
+            var circle_marker_cfeadd04a932d8d7bb8292eab5b2a953 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_829959cb8dc849bdf141f79e519e3cd1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7de262e4b326b36fcc49464e673f2e59 = $(`<div id="html_7de262e4b326b36fcc49464e673f2e59" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2022<br>Chemical: Ammonia (7664-41-7)<br>Releases: 1,344 lbs</div>`)[0];
+                popup_829959cb8dc849bdf141f79e519e3cd1.setContent(html_7de262e4b326b36fcc49464e673f2e59);
+            
+        
+
+        circle_marker_cfeadd04a932d8d7bb8292eab5b2a953.bindPopup(popup_829959cb8dc849bdf141f79e519e3cd1)
+        ;
+
+        
+    
+    
+            var circle_marker_eedd77fb8cddc773fca4e5e147755638 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_c55e073eee047b1cb78d889826f88007 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_27565df3f88b05438bf0810dba3f0056 = $(`<div id="html_27565df3f88b05438bf0810dba3f0056" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2023<br>Chemical: Certain glycol ethers (N230)<br>Releases: 1,052 lbs</div>`)[0];
+                popup_c55e073eee047b1cb78d889826f88007.setContent(html_27565df3f88b05438bf0810dba3f0056);
+            
+        
+
+        circle_marker_eedd77fb8cddc773fca4e5e147755638.bindPopup(popup_c55e073eee047b1cb78d889826f88007)
+        ;
+
+        
+    
+    
+            var circle_marker_5d3f90b7f9494bfda5008a5f33c64d6b = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_e887afc008691d541995151603afe237 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb0bee8e04da91e10dfc36edb91acef7 = $(`<div id="html_bb0bee8e04da91e10dfc36edb91acef7" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2020<br>Chemical: Nitric acid (7697-37-2)<br>Releases: 1,000 lbs</div>`)[0];
+                popup_e887afc008691d541995151603afe237.setContent(html_bb0bee8e04da91e10dfc36edb91acef7);
+            
+        
+
+        circle_marker_5d3f90b7f9494bfda5008a5f33c64d6b.bindPopup(popup_e887afc008691d541995151603afe237)
+        ;
+
+        
+    
+    
+            var circle_marker_8be5486f4188c51d09087406f1c6c5b4 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_f4802a84b57d8c1aac9c96822d7899d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a315083ee32e5ba008fceb9a49290ff5 = $(`<div id="html_a315083ee32e5ba008fceb9a49290ff5" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2021<br>Chemical: Nitric acid (7697-37-2)<br>Releases: 1,000 lbs</div>`)[0];
+                popup_f4802a84b57d8c1aac9c96822d7899d4.setContent(html_a315083ee32e5ba008fceb9a49290ff5);
+            
+        
+
+        circle_marker_8be5486f4188c51d09087406f1c6c5b4.bindPopup(popup_f4802a84b57d8c1aac9c96822d7899d4)
+        ;
+
+        
+    
+    
+            var circle_marker_78aafde03b049333b49973ee3182a519 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_bf0a60d66bbfcac63d46660c11a39e37 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7e03d67c111ff3fe5abbececf79d20ca = $(`<div id="html_7e03d67c111ff3fe5abbececf79d20ca" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2022<br>Chemical: Nitric acid (7697-37-2)<br>Releases: 1,000 lbs</div>`)[0];
+                popup_bf0a60d66bbfcac63d46660c11a39e37.setContent(html_7e03d67c111ff3fe5abbececf79d20ca);
+            
+        
+
+        circle_marker_78aafde03b049333b49973ee3182a519.bindPopup(popup_bf0a60d66bbfcac63d46660c11a39e37)
+        ;
+
+        
+    
+    
+            var circle_marker_62e588a5aeb6c5cb25956666cf2c96ac = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_c0b22ef65b28b26729aa6a3a24776c94 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_04b84f31401378c98136d99ead2274f5 = $(`<div id="html_04b84f31401378c98136d99ead2274f5" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2023<br>Chemical: Nitric acid (7697-37-2)<br>Releases: 1,000 lbs</div>`)[0];
+                popup_c0b22ef65b28b26729aa6a3a24776c94.setContent(html_04b84f31401378c98136d99ead2274f5);
+            
+        
+
+        circle_marker_62e588a5aeb6c5cb25956666cf2c96ac.bindPopup(popup_c0b22ef65b28b26729aa6a3a24776c94)
+        ;
+
+        
+    
+    
+            var circle_marker_6839c17076d476bd99c037832ef6842d = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_e2cddf91519cf97ed059c2b705e49ab1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2e61121b1333c3ee57195313f9bd8e3b = $(`<div id="html_2e61121b1333c3ee57195313f9bd8e3b" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2024<br>Chemical: Nitric acid (7697-37-2)<br>Releases: 1,000 lbs</div>`)[0];
+                popup_e2cddf91519cf97ed059c2b705e49ab1.setContent(html_2e61121b1333c3ee57195313f9bd8e3b);
+            
+        
+
+        circle_marker_6839c17076d476bd99c037832ef6842d.bindPopup(popup_e2cddf91519cf97ed059c2b705e49ab1)
+        ;
+
+        
+    
+    
+            var circle_marker_e304166e3956fe3bc874d5ffea7129b6 = L.circleMarker(
+                [37.10820502, -120.9391526],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_1f8a63b9a0f73997cada9297398c1a70 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ed12762a5244e5fd74b07b441e4452d4 = $(`<div id="html_ed12762a5244e5fd74b07b441e4452d4" style="width: 100.0%; height: 100.0%;"><b>INGOMAR PACKING</b><br>Year: 2024<br>Chemical: Ammonia (7664-41-7)<br>Releases: 777 lbs</div>`)[0];
+                popup_1f8a63b9a0f73997cada9297398c1a70.setContent(html_ed12762a5244e5fd74b07b441e4452d4);
+            
+        
+
+        circle_marker_e304166e3956fe3bc874d5ffea7129b6.bindPopup(popup_1f8a63b9a0f73997cada9297398c1a70)
+        ;
+
+        
+    
+    
+            var circle_marker_064adaf8714840ed26f44828731d8852 = L.circleMarker(
+                [37.10820502, -120.9391526],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_d4ebe83460e367c8d5b2c7ceb8239462 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_78f8fbcb78d2e57cfeb42a35799e274c = $(`<div id="html_78f8fbcb78d2e57cfeb42a35799e274c" style="width: 100.0%; height: 100.0%;"><b>INGOMAR PACKING</b><br>Year: 2022<br>Chemical: Ammonia (7664-41-7)<br>Releases: 600 lbs</div>`)[0];
+                popup_d4ebe83460e367c8d5b2c7ceb8239462.setContent(html_78f8fbcb78d2e57cfeb42a35799e274c);
+            
+        
+
+        circle_marker_064adaf8714840ed26f44828731d8852.bindPopup(popup_d4ebe83460e367c8d5b2c7ceb8239462)
+        ;
+
+        
+    
+    
+            var circle_marker_a3e2636d6992fc11e51caa5078334d90 = L.circleMarker(
+                [37.10820502, -120.9391526],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_d36d8575478e9bd8881c478c8d0f65b3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_840c34edf7e7c07d7854a2e915fa090c = $(`<div id="html_840c34edf7e7c07d7854a2e915fa090c" style="width: 100.0%; height: 100.0%;"><b>INGOMAR PACKING</b><br>Year: 2021<br>Chemical: Ammonia (7664-41-7)<br>Releases: 488 lbs</div>`)[0];
+                popup_d36d8575478e9bd8881c478c8d0f65b3.setContent(html_840c34edf7e7c07d7854a2e915fa090c);
+            
+        
+
+        circle_marker_a3e2636d6992fc11e51caa5078334d90.bindPopup(popup_d36d8575478e9bd8881c478c8d0f65b3)
+        ;
+
+        
+    
+    
+            var circle_marker_908b5115fd2226ac127d4f8412024c8e = L.circleMarker(
+                [37.10820502, -120.9391526],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_4dcce4169fa31e1a6b7b62c9c886b7d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_019effde3c51e162ffabe803947242a4 = $(`<div id="html_019effde3c51e162ffabe803947242a4" style="width: 100.0%; height: 100.0%;"><b>INGOMAR PACKING</b><br>Year: 2020<br>Chemical: Ammonia (7664-41-7)<br>Releases: 421 lbs</div>`)[0];
+                popup_4dcce4169fa31e1a6b7b62c9c886b7d4.setContent(html_019effde3c51e162ffabe803947242a4);
+            
+        
+
+        circle_marker_908b5115fd2226ac127d4f8412024c8e.bindPopup(popup_4dcce4169fa31e1a6b7b62c9c886b7d4)
+        ;
+
+        
+    
+    
+            var circle_marker_cda9a18d0c46b99a9d1ce6f2e6928e63 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_c03d8574b8325f83858654167f1ca031 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b44d63e24ab8a1c5b7de3c3a4710177b = $(`<div id="html_b44d63e24ab8a1c5b7de3c3a4710177b" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2020<br>Chemical: Chlorine dioxide (10049-04-4)<br>Releases: 10 lbs</div>`)[0];
+                popup_c03d8574b8325f83858654167f1ca031.setContent(html_b44d63e24ab8a1c5b7de3c3a4710177b);
+            
+        
+
+        circle_marker_cda9a18d0c46b99a9d1ce6f2e6928e63.bindPopup(popup_c03d8574b8325f83858654167f1ca031)
+        ;
+
+        
+    
+    
+            var circle_marker_f5fd826a9c2f8a8970513963dd4c9734 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_d086256f514c8410f2b8a09ab8a3dbea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ceb7156f796f938e796ef09e8bfb7a51 = $(`<div id="html_ceb7156f796f938e796ef09e8bfb7a51" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2020<br>Chemical: Peracetic acid (79-21-0)<br>Releases: 10 lbs</div>`)[0];
+                popup_d086256f514c8410f2b8a09ab8a3dbea.setContent(html_ceb7156f796f938e796ef09e8bfb7a51);
+            
+        
+
+        circle_marker_f5fd826a9c2f8a8970513963dd4c9734.bindPopup(popup_d086256f514c8410f2b8a09ab8a3dbea)
+        ;
+
+        
+    
+    
+            var circle_marker_052a52d1a107475b96b64599a454c54f = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_8e431df8e699664d1d58c575b08edcf9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0d216db79140ef1acfe35a27f5b61e01 = $(`<div id="html_0d216db79140ef1acfe35a27f5b61e01" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2021<br>Chemical: Chlorine dioxide (10049-04-4)<br>Releases: 10 lbs</div>`)[0];
+                popup_8e431df8e699664d1d58c575b08edcf9.setContent(html_0d216db79140ef1acfe35a27f5b61e01);
+            
+        
+
+        circle_marker_052a52d1a107475b96b64599a454c54f.bindPopup(popup_8e431df8e699664d1d58c575b08edcf9)
+        ;
+
+        
+    
+    
+            var circle_marker_0dd239690561baf5c4a3ba082dcee056 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_028e317f1ed717d158b10a1a05687d40 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_88d8cba7eef51488704f9bd839279dda = $(`<div id="html_88d8cba7eef51488704f9bd839279dda" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2021<br>Chemical: Peracetic acid (79-21-0)<br>Releases: 10 lbs</div>`)[0];
+                popup_028e317f1ed717d158b10a1a05687d40.setContent(html_88d8cba7eef51488704f9bd839279dda);
+            
+        
+
+        circle_marker_0dd239690561baf5c4a3ba082dcee056.bindPopup(popup_028e317f1ed717d158b10a1a05687d40)
+        ;
+
+        
+    
+    
+            var circle_marker_e0801ceb0975d3228ae062e11396bf14 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_b3f14c12c0a7071efa78d4876ea16d74 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_636d7a889afa61d55b3712316540439d = $(`<div id="html_636d7a889afa61d55b3712316540439d" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2023<br>Chemical: Peracetic acid (79-21-0)<br>Releases: 10 lbs</div>`)[0];
+                popup_b3f14c12c0a7071efa78d4876ea16d74.setContent(html_636d7a889afa61d55b3712316540439d);
+            
+        
+
+        circle_marker_e0801ceb0975d3228ae062e11396bf14.bindPopup(popup_b3f14c12c0a7071efa78d4876ea16d74)
+        ;
+
+        
+    
+    
+            var circle_marker_14e12bcb6f7ed1f495fa01dfb6d96469 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_0adb8ec14e48eb58434bc8b1ed86802c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e6119baad80f38c4dd5980c9c8be3ca0 = $(`<div id="html_e6119baad80f38c4dd5980c9c8be3ca0" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2024<br>Chemical: Peracetic acid (79-21-0)<br>Releases: 10 lbs</div>`)[0];
+                popup_0adb8ec14e48eb58434bc8b1ed86802c.setContent(html_e6119baad80f38c4dd5980c9c8be3ca0);
+            
+        
+
+        circle_marker_14e12bcb6f7ed1f495fa01dfb6d96469.bindPopup(popup_0adb8ec14e48eb58434bc8b1ed86802c)
+        ;
+
+        
+    
+    
+            var circle_marker_18eb12eb92f31297c9e7747aabfe183f = L.circleMarker(
+                [37.28550243, -120.502004],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_c4ed200c4c41f47daa11c390fc147490 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5609924e6915b94ce5d799bbf78ee2b = $(`<div id="html_b5609924e6915b94ce5d799bbf78ee2b" style="width: 100.0%; height: 100.0%;"><b>O'KEEFFE</b><br>Year: 2023<br>Chemical: Acrylamide (79-06-1)<br>Releases: 6 lbs</div>`)[0];
+                popup_c4ed200c4c41f47daa11c390fc147490.setContent(html_b5609924e6915b94ce5d799bbf78ee2b);
+            
+        
+
+        circle_marker_18eb12eb92f31297c9e7747aabfe183f.bindPopup(popup_c4ed200c4c41f47daa11c390fc147490)
+        ;
+
+        
+    
+    
+            var circle_marker_a0d553b70a1dad2b994232353ca16789 = L.circleMarker(
+                [37.3830447, -120.5592957],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_bd3504eb5c08f27519130893ca78e773 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a393618b6fe165f2e6463046f5ee257 = $(`<div id="html_0a393618b6fe165f2e6463046f5ee257" style="width: 100.0%; height: 100.0%;"><b>ATWATER FEDERAL PRISON</b><br>Year: 2021<br>Chemical: Lead (7439-92-1)<br>Releases: 3 lbs</div>`)[0];
+                popup_bd3504eb5c08f27519130893ca78e773.setContent(html_0a393618b6fe165f2e6463046f5ee257);
+            
+        
+
+        circle_marker_a0d553b70a1dad2b994232353ca16789.bindPopup(popup_bd3504eb5c08f27519130893ca78e773)
+        ;
+
+        
+    
+    
+            var circle_marker_646b7171cb6652da1ffa0b2e33a0b02f = L.circleMarker(
+                [37.28550243, -120.502004],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_1dddc8ce2d80f788e17835b94e632e25 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2f238fe5f69a286b1640944866b2a257 = $(`<div id="html_2f238fe5f69a286b1640944866b2a257" style="width: 100.0%; height: 100.0%;"><b>O'KEEFFE</b><br>Year: 2024<br>Chemical: Acrylamide (79-06-1)<br>Releases: 1 lbs</div>`)[0];
+                popup_1dddc8ce2d80f788e17835b94e632e25.setContent(html_2f238fe5f69a286b1640944866b2a257);
+            
+        
+
+        circle_marker_646b7171cb6652da1ffa0b2e33a0b02f.bindPopup(popup_1dddc8ce2d80f788e17835b94e632e25)
+        ;
+
+        
+    
+    
+            var circle_marker_592dd067bd0dbbb30aab89857c395f22 = L.circleMarker(
+                [37.45743408, -120.5953438],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_dab7b923d15cfe2aa2522afdb9bade4d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ddb5847ca4570c0a23398e8d4a28688d = $(`<div id="html_ddb5847ca4570c0a23398e8d4a28688d" style="width: 100.0%; height: 100.0%;"><b>SANTA FE MATERIALS WINTON PLANT</b><br>Year: 2022<br>Chemical: Polycyclic aromatic compounds (N590)<br>Releases: 0 lbs</div>`)[0];
+                popup_dab7b923d15cfe2aa2522afdb9bade4d.setContent(html_ddb5847ca4570c0a23398e8d4a28688d);
+            
+        
+
+        circle_marker_592dd067bd0dbbb30aab89857c395f22.bindPopup(popup_dab7b923d15cfe2aa2522afdb9bade4d)
+        ;
+
+        
+    
+    
+            var circle_marker_27fffa23c591cd43cf89fe328f499240 = L.circleMarker(
+                [37.45743408, -120.5953438],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_1f0b6171a9467095a82e68a27fa62ed8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e65dde3d27754a989900cbcabbb5d46 = $(`<div id="html_8e65dde3d27754a989900cbcabbb5d46" style="width: 100.0%; height: 100.0%;"><b>SANTA FE MATERIALS WINTON PLANT</b><br>Year: 2021<br>Chemical: Polycyclic aromatic compounds (N590)<br>Releases: 0 lbs</div>`)[0];
+                popup_1f0b6171a9467095a82e68a27fa62ed8.setContent(html_8e65dde3d27754a989900cbcabbb5d46);
+            
+        
+
+        circle_marker_27fffa23c591cd43cf89fe328f499240.bindPopup(popup_1f0b6171a9467095a82e68a27fa62ed8)
+        ;
+
+        
+    
+    
+            var circle_marker_3598adbbb12f8680a79cd90b362c2824 = L.circleMarker(
+                [37.05680751, -120.8397415],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_3c83282ce8492cd5ebda18c9394ac09e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_23580ea101d713bf1757b82fc7dd21a0 = $(`<div id="html_23580ea101d713bf1757b82fc7dd21a0" style="width: 100.0%; height: 100.0%;"><b>CALIFORNIA DAIRIES INC LOS BANOS</b><br>Year: 2020<br>Chemical: Nitric acid (7697-37-2)<br>Releases: 0 lbs</div>`)[0];
+                popup_3c83282ce8492cd5ebda18c9394ac09e.setContent(html_23580ea101d713bf1757b82fc7dd21a0);
+            
+        
+
+        circle_marker_3598adbbb12f8680a79cd90b362c2824.bindPopup(popup_3c83282ce8492cd5ebda18c9394ac09e)
+        ;
+
+        
+    
+    
+            var circle_marker_6250ba3bfd037f9d8c509447a744cf00 = L.circleMarker(
+                [37.05680751, -120.8397415],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_6f7d95e04363f95a5012c2d3bc18433a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f3498b9dbfa5aa62ebc85dad69445d19 = $(`<div id="html_f3498b9dbfa5aa62ebc85dad69445d19" style="width: 100.0%; height: 100.0%;"><b>CALIFORNIA DAIRIES INC LOS BANOS</b><br>Year: 2021<br>Chemical: Nitric acid (7697-37-2)<br>Releases: 0 lbs</div>`)[0];
+                popup_6f7d95e04363f95a5012c2d3bc18433a.setContent(html_f3498b9dbfa5aa62ebc85dad69445d19);
+            
+        
+
+        circle_marker_6250ba3bfd037f9d8c509447a744cf00.bindPopup(popup_6f7d95e04363f95a5012c2d3bc18433a)
+        ;
+
+        
+    
+    
+            var circle_marker_81a58ba02f5d34e8040037570be56767 = L.circleMarker(
+                [37.05680751, -120.8397415],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_4847b2a4e15fdbd828f55dd00209ba44 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a1eaf822160d1ae8b28953616314d575 = $(`<div id="html_a1eaf822160d1ae8b28953616314d575" style="width: 100.0%; height: 100.0%;"><b>CALIFORNIA DAIRIES INC LOS BANOS</b><br>Year: 2022<br>Chemical: Nitric acid (7697-37-2)<br>Releases: 0 lbs</div>`)[0];
+                popup_4847b2a4e15fdbd828f55dd00209ba44.setContent(html_a1eaf822160d1ae8b28953616314d575);
+            
+        
+
+        circle_marker_81a58ba02f5d34e8040037570be56767.bindPopup(popup_4847b2a4e15fdbd828f55dd00209ba44)
+        ;
+
+        
+    
+    
+            var circle_marker_5aaed837adb859ea9d08b6ca1041e65f = L.circleMarker(
+                [37.05680751, -120.8397415],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_8c9c36a082a1883f9b749690b891f9b8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4fe4302f1e88ec141252256eb31a3402 = $(`<div id="html_4fe4302f1e88ec141252256eb31a3402" style="width: 100.0%; height: 100.0%;"><b>CALIFORNIA DAIRIES INC LOS BANOS</b><br>Year: 2023<br>Chemical: Nitric acid (7697-37-2)<br>Releases: 0 lbs</div>`)[0];
+                popup_8c9c36a082a1883f9b749690b891f9b8.setContent(html_4fe4302f1e88ec141252256eb31a3402);
+            
+        
+
+        circle_marker_5aaed837adb859ea9d08b6ca1041e65f.bindPopup(popup_8c9c36a082a1883f9b749690b891f9b8)
+        ;
+
+        
+    
+    
+            var circle_marker_193c03593fd9366714f06bfa18fb0fb8 = L.circleMarker(
+                [37.05680751, -120.8397415],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_da51da94e7a0a8dc1218a1a467e1b0d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_419384ed500e99859ba3da6cf31b2c81 = $(`<div id="html_419384ed500e99859ba3da6cf31b2c81" style="width: 100.0%; height: 100.0%;"><b>CALIFORNIA DAIRIES INC LOS BANOS</b><br>Year: 2024<br>Chemical: Nitric acid (7697-37-2)<br>Releases: 0 lbs</div>`)[0];
+                popup_da51da94e7a0a8dc1218a1a467e1b0d4.setContent(html_419384ed500e99859ba3da6cf31b2c81);
+            
+        
+
+        circle_marker_193c03593fd9366714f06bfa18fb0fb8.bindPopup(popup_da51da94e7a0a8dc1218a1a467e1b0d4)
+        ;
+
+        
+    
+    
+            var circle_marker_2c5f6d99d35560ae5f1cb075688784d8 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_74bccee0a1fa68cc62f6a941df164e6b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d11ff0ecb761cba67c7ce0332e69b7f6 = $(`<div id="html_d11ff0ecb761cba67c7ce0332e69b7f6" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2020<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 0 lbs</div>`)[0];
+                popup_74bccee0a1fa68cc62f6a941df164e6b.setContent(html_d11ff0ecb761cba67c7ce0332e69b7f6);
+            
+        
+
+        circle_marker_2c5f6d99d35560ae5f1cb075688784d8.bindPopup(popup_74bccee0a1fa68cc62f6a941df164e6b)
+        ;
+
+        
+    
+    
+            var circle_marker_527f84b1ff3ca3e19cdeccd35968e02d = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_bfcdb326ded673a0eb9a780eecd6d0b7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_757f81958e46fd42f46dcf2023718b62 = $(`<div id="html_757f81958e46fd42f46dcf2023718b62" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2021<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 0 lbs</div>`)[0];
+                popup_bfcdb326ded673a0eb9a780eecd6d0b7.setContent(html_757f81958e46fd42f46dcf2023718b62);
+            
+        
+
+        circle_marker_527f84b1ff3ca3e19cdeccd35968e02d.bindPopup(popup_bfcdb326ded673a0eb9a780eecd6d0b7)
+        ;
+
+        
+    
+    
+            var circle_marker_0e46f069e69058f1d38423527e5756e5 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_5db5cd3b2f22be415c45df39a90ff9a0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7dc179fad3dd15943bfc05724c817e8a = $(`<div id="html_7dc179fad3dd15943bfc05724c817e8a" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2022<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 0 lbs</div>`)[0];
+                popup_5db5cd3b2f22be415c45df39a90ff9a0.setContent(html_7dc179fad3dd15943bfc05724c817e8a);
+            
+        
+
+        circle_marker_0e46f069e69058f1d38423527e5756e5.bindPopup(popup_5db5cd3b2f22be415c45df39a90ff9a0)
+        ;
+
+        
+    
+    
+            var circle_marker_e13a043fead1b8b620db1c987c4aa476 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_a0fae27f90f7858301e134df74f481e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cccb027c3a898b9e35d654f1b4a964a4 = $(`<div id="html_cccb027c3a898b9e35d654f1b4a964a4" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2023<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: 0 lbs</div>`)[0];
+                popup_a0fae27f90f7858301e134df74f481e9.setContent(html_cccb027c3a898b9e35d654f1b4a964a4);
+            
+        
+
+        circle_marker_e13a043fead1b8b620db1c987c4aa476.bindPopup(popup_a0fae27f90f7858301e134df74f481e9)
+        ;
+
+        
+    
+    
+            var circle_marker_554657a00a5d79df920ef291dca049de = L.circleMarker(
+                [37.25529945, -120.9971282],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_ab1009958b7324cad2bdbcb4a3d0a6eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_61323932ebab108e39ec921a15ed0540 = $(`<div id="html_61323932ebab108e39ec921a15ed0540" style="width: 100.0%; height: 100.0%;"><b>SAPUTO CHEESE USA INC</b><br>Year: 2020<br>Chemical: Nitric acid (7697-37-2)<br>Releases: 0 lbs</div>`)[0];
+                popup_ab1009958b7324cad2bdbcb4a3d0a6eb.setContent(html_61323932ebab108e39ec921a15ed0540);
+            
+        
+
+        circle_marker_554657a00a5d79df920ef291dca049de.bindPopup(popup_ab1009958b7324cad2bdbcb4a3d0a6eb)
+        ;
+
+        
+    
+    
+            var circle_marker_fd6f7c316a7b28f18841e6e3fe71d7e6 = L.circleMarker(
+                [37.25529945, -120.9971282],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_85825a692479a8d9d5476c9fb7cb823e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c14264db8f30687bf88f39f8dba5ba34 = $(`<div id="html_c14264db8f30687bf88f39f8dba5ba34" style="width: 100.0%; height: 100.0%;"><b>SAPUTO CHEESE USA INC</b><br>Year: 2024<br>Chemical: Nitric acid (7697-37-2)<br>Releases: 0 lbs</div>`)[0];
+                popup_85825a692479a8d9d5476c9fb7cb823e.setContent(html_c14264db8f30687bf88f39f8dba5ba34);
+            
+        
+
+        circle_marker_fd6f7c316a7b28f18841e6e3fe71d7e6.bindPopup(popup_85825a692479a8d9d5476c9fb7cb823e)
+        ;
+
+        
+    
+    
+            var circle_marker_a2a6ea28173ba14c1d90f1671227f648 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_5a6328f0a3065644eddbb4ceaca586a1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a2d2cc48e93182e087419385e9478b11 = $(`<div id="html_a2d2cc48e93182e087419385e9478b11" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2020<br>Chemical: Copper compounds (N100)<br>Releases: nan lbs</div>`)[0];
+                popup_5a6328f0a3065644eddbb4ceaca586a1.setContent(html_a2d2cc48e93182e087419385e9478b11);
+            
+        
+
+        circle_marker_a2a6ea28173ba14c1d90f1671227f648.bindPopup(popup_5a6328f0a3065644eddbb4ceaca586a1)
+        ;
+
+        
+    
+    
+            var circle_marker_1d35ee4d6601e0225d91bbc700b75627 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_f6b1d27c9b10e7c05382571b9cbc3ccb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_978e9e0253e2f54fa0f7b9796396e313 = $(`<div id="html_978e9e0253e2f54fa0f7b9796396e313" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2020<br>Chemical: Manganese compounds (N450)<br>Releases: nan lbs</div>`)[0];
+                popup_f6b1d27c9b10e7c05382571b9cbc3ccb.setContent(html_978e9e0253e2f54fa0f7b9796396e313);
+            
+        
+
+        circle_marker_1d35ee4d6601e0225d91bbc700b75627.bindPopup(popup_f6b1d27c9b10e7c05382571b9cbc3ccb)
+        ;
+
+        
+    
+    
+            var circle_marker_0bc72d70fe4f8f06bb906128e3ebbd03 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_82c07683bb7d678f963021e7117f4949 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3c3b4e33f5330cf13048bcbcb15d8f43 = $(`<div id="html_3c3b4e33f5330cf13048bcbcb15d8f43" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2020<br>Chemical: Zinc compounds (N982)<br>Releases: nan lbs</div>`)[0];
+                popup_82c07683bb7d678f963021e7117f4949.setContent(html_3c3b4e33f5330cf13048bcbcb15d8f43);
+            
+        
+
+        circle_marker_0bc72d70fe4f8f06bb906128e3ebbd03.bindPopup(popup_82c07683bb7d678f963021e7117f4949)
+        ;
+
+        
+    
+    
+            var circle_marker_954d78cc6a28f34b92af8726d3e4ffe2 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_f75b68db094c12c463cf98ccebdf1b55 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b29092f4b41e15145e1893d78bd753a6 = $(`<div id="html_b29092f4b41e15145e1893d78bd753a6" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2021<br>Chemical: Copper compounds (N100)<br>Releases: nan lbs</div>`)[0];
+                popup_f75b68db094c12c463cf98ccebdf1b55.setContent(html_b29092f4b41e15145e1893d78bd753a6);
+            
+        
+
+        circle_marker_954d78cc6a28f34b92af8726d3e4ffe2.bindPopup(popup_f75b68db094c12c463cf98ccebdf1b55)
+        ;
+
+        
+    
+    
+            var circle_marker_7010998baf24a93275c323845af59bf0 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_9dfb369e4aff42c37c8fd2f517cc7560 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c060f0693e1a3bc441d57624f48afee6 = $(`<div id="html_c060f0693e1a3bc441d57624f48afee6" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2021<br>Chemical: Manganese compounds (N450)<br>Releases: nan lbs</div>`)[0];
+                popup_9dfb369e4aff42c37c8fd2f517cc7560.setContent(html_c060f0693e1a3bc441d57624f48afee6);
+            
+        
+
+        circle_marker_7010998baf24a93275c323845af59bf0.bindPopup(popup_9dfb369e4aff42c37c8fd2f517cc7560)
+        ;
+
+        
+    
+    
+            var circle_marker_df8941dbdee6bf287c01dc2e54992d9f = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_99af312f8e678cda21d4d7fb4360e378 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_40687c255dcc0100a4921da344d8923f = $(`<div id="html_40687c255dcc0100a4921da344d8923f" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2021<br>Chemical: Toluene (108-88-3)<br>Releases: nan lbs</div>`)[0];
+                popup_99af312f8e678cda21d4d7fb4360e378.setContent(html_40687c255dcc0100a4921da344d8923f);
+            
+        
+
+        circle_marker_df8941dbdee6bf287c01dc2e54992d9f.bindPopup(popup_99af312f8e678cda21d4d7fb4360e378)
+        ;
+
+        
+    
+    
+            var circle_marker_3765742477ca984239b29ca7c812bb2e = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_4a281a66154611ea73d341b801a9502d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ddfcdda3f706a46f1196f73cc2dbd98d = $(`<div id="html_ddfcdda3f706a46f1196f73cc2dbd98d" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2021<br>Chemical: Xylene (mixed isomers) (1330-20-7)<br>Releases: nan lbs</div>`)[0];
+                popup_4a281a66154611ea73d341b801a9502d.setContent(html_ddfcdda3f706a46f1196f73cc2dbd98d);
+            
+        
+
+        circle_marker_3765742477ca984239b29ca7c812bb2e.bindPopup(popup_4a281a66154611ea73d341b801a9502d)
+        ;
+
+        
+    
+    
+            var circle_marker_ca2a46fffa7673815d42c25854b4350c = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_b4101f6648c9f6adbfc38c7e25b234cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41fbd07b2100169e685beab509ea8460 = $(`<div id="html_41fbd07b2100169e685beab509ea8460" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2021<br>Chemical: Zinc compounds (N982)<br>Releases: nan lbs</div>`)[0];
+                popup_b4101f6648c9f6adbfc38c7e25b234cc.setContent(html_41fbd07b2100169e685beab509ea8460);
+            
+        
+
+        circle_marker_ca2a46fffa7673815d42c25854b4350c.bindPopup(popup_b4101f6648c9f6adbfc38c7e25b234cc)
+        ;
+
+        
+    
+    
+            var circle_marker_e34685a87b9084269ad26945178893f4 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_ad533297d01b484f708c6c45c64d6599 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_622ea75e597005ac801c1006a414cc43 = $(`<div id="html_622ea75e597005ac801c1006a414cc43" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2022<br>Chemical: Copper compounds (N100)<br>Releases: nan lbs</div>`)[0];
+                popup_ad533297d01b484f708c6c45c64d6599.setContent(html_622ea75e597005ac801c1006a414cc43);
+            
+        
+
+        circle_marker_e34685a87b9084269ad26945178893f4.bindPopup(popup_ad533297d01b484f708c6c45c64d6599)
+        ;
+
+        
+    
+    
+            var circle_marker_0a8c2cf3bfc77e8cda404da323d1948d = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_6729474d41d8ea484eb75fc97aa2eab8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_81f2a0607831434f28f8ae0c41444471 = $(`<div id="html_81f2a0607831434f28f8ae0c41444471" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2022<br>Chemical: Manganese compounds (N450)<br>Releases: nan lbs</div>`)[0];
+                popup_6729474d41d8ea484eb75fc97aa2eab8.setContent(html_81f2a0607831434f28f8ae0c41444471);
+            
+        
+
+        circle_marker_0a8c2cf3bfc77e8cda404da323d1948d.bindPopup(popup_6729474d41d8ea484eb75fc97aa2eab8)
+        ;
+
+        
+    
+    
+            var circle_marker_9d68245f2c4af3dd5574720fbf76505c = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_c4f2092df24186f431355547894e37c2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8339fe3c4987d8dff07574a6e47d7d8f = $(`<div id="html_8339fe3c4987d8dff07574a6e47d7d8f" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2022<br>Chemical: Toluene (108-88-3)<br>Releases: nan lbs</div>`)[0];
+                popup_c4f2092df24186f431355547894e37c2.setContent(html_8339fe3c4987d8dff07574a6e47d7d8f);
+            
+        
+
+        circle_marker_9d68245f2c4af3dd5574720fbf76505c.bindPopup(popup_c4f2092df24186f431355547894e37c2)
+        ;
+
+        
+    
+    
+            var circle_marker_7bcb9507d30a783f0fd6499624730330 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_5c469149f2abc154577e677cf6cc3d7e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dba1603cc0360e0d9c25dcbd8cc5f1ec = $(`<div id="html_dba1603cc0360e0d9c25dcbd8cc5f1ec" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2022<br>Chemical: Xylene (mixed isomers) (1330-20-7)<br>Releases: nan lbs</div>`)[0];
+                popup_5c469149f2abc154577e677cf6cc3d7e.setContent(html_dba1603cc0360e0d9c25dcbd8cc5f1ec);
+            
+        
+
+        circle_marker_7bcb9507d30a783f0fd6499624730330.bindPopup(popup_5c469149f2abc154577e677cf6cc3d7e)
+        ;
+
+        
+    
+    
+            var circle_marker_9a64931444d008d0e6cf3a8500022e04 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_e4abc8e99cd8cb3b49179c9439c72c44 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_548e0e49eaa8df2305fc99fc1872d391 = $(`<div id="html_548e0e49eaa8df2305fc99fc1872d391" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2022<br>Chemical: Zinc compounds (N982)<br>Releases: nan lbs</div>`)[0];
+                popup_e4abc8e99cd8cb3b49179c9439c72c44.setContent(html_548e0e49eaa8df2305fc99fc1872d391);
+            
+        
+
+        circle_marker_9a64931444d008d0e6cf3a8500022e04.bindPopup(popup_e4abc8e99cd8cb3b49179c9439c72c44)
+        ;
+
+        
+    
+    
+            var circle_marker_e40e28e9dedf240b5ef5f14641ddf3b2 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_b5d89127d1f860f8fd2c410d1ef8331b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6d057174283e5add00e14250b7b1905 = $(`<div id="html_f6d057174283e5add00e14250b7b1905" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2023<br>Chemical: Copper compounds (N100)<br>Releases: nan lbs</div>`)[0];
+                popup_b5d89127d1f860f8fd2c410d1ef8331b.setContent(html_f6d057174283e5add00e14250b7b1905);
+            
+        
+
+        circle_marker_e40e28e9dedf240b5ef5f14641ddf3b2.bindPopup(popup_b5d89127d1f860f8fd2c410d1ef8331b)
+        ;
+
+        
+    
+    
+            var circle_marker_8f20dc71724912441b4a3721cd2c5bcd = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_aa08d89a30aa0f14fe36b8149afabec6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1cb11e0b4d008c01c396836978fa8dd3 = $(`<div id="html_1cb11e0b4d008c01c396836978fa8dd3" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2023<br>Chemical: Manganese compounds (N450)<br>Releases: nan lbs</div>`)[0];
+                popup_aa08d89a30aa0f14fe36b8149afabec6.setContent(html_1cb11e0b4d008c01c396836978fa8dd3);
+            
+        
+
+        circle_marker_8f20dc71724912441b4a3721cd2c5bcd.bindPopup(popup_aa08d89a30aa0f14fe36b8149afabec6)
+        ;
+
+        
+    
+    
+            var circle_marker_f4087928fb1455067c093cb8b1fbdf00 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_2c5e65c14915626007c107f1421814af = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bcbade2a507575b685e73b6a6e5ed487 = $(`<div id="html_bcbade2a507575b685e73b6a6e5ed487" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2023<br>Chemical: Phosphorus (yellow or white) (12185-10-3)<br>Releases: nan lbs</div>`)[0];
+                popup_2c5e65c14915626007c107f1421814af.setContent(html_bcbade2a507575b685e73b6a6e5ed487);
+            
+        
+
+        circle_marker_f4087928fb1455067c093cb8b1fbdf00.bindPopup(popup_2c5e65c14915626007c107f1421814af)
+        ;
+
+        
+    
+    
+            var circle_marker_2aad3a7667c1e8894dd1626b0c5b1528 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_c700c554cb15de1859fde4a11ad322fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_70c3404e6e0b9d7bee370ae703982253 = $(`<div id="html_70c3404e6e0b9d7bee370ae703982253" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2023<br>Chemical: Toluene (108-88-3)<br>Releases: nan lbs</div>`)[0];
+                popup_c700c554cb15de1859fde4a11ad322fe.setContent(html_70c3404e6e0b9d7bee370ae703982253);
+            
+        
+
+        circle_marker_2aad3a7667c1e8894dd1626b0c5b1528.bindPopup(popup_c700c554cb15de1859fde4a11ad322fe)
+        ;
+
+        
+    
+    
+            var circle_marker_325ac46c9e4593253fc186a67d4b3407 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_04032090aa89b1091bce4e5dc9334484 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ab7abeaba8eaa9701ad059073e366291 = $(`<div id="html_ab7abeaba8eaa9701ad059073e366291" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2023<br>Chemical: Xylene (mixed isomers) (1330-20-7)<br>Releases: nan lbs</div>`)[0];
+                popup_04032090aa89b1091bce4e5dc9334484.setContent(html_ab7abeaba8eaa9701ad059073e366291);
+            
+        
+
+        circle_marker_325ac46c9e4593253fc186a67d4b3407.bindPopup(popup_04032090aa89b1091bce4e5dc9334484)
+        ;
+
+        
+    
+    
+            var circle_marker_c9ca5832f1b908cd175e5a7f1ea30078 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_2d6f03ea0e710fd59531cc8e531e9693 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_054003f4a289e44f9a097dc26b5623a6 = $(`<div id="html_054003f4a289e44f9a097dc26b5623a6" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2023<br>Chemical: Zinc compounds (N982)<br>Releases: nan lbs</div>`)[0];
+                popup_2d6f03ea0e710fd59531cc8e531e9693.setContent(html_054003f4a289e44f9a097dc26b5623a6);
+            
+        
+
+        circle_marker_c9ca5832f1b908cd175e5a7f1ea30078.bindPopup(popup_2d6f03ea0e710fd59531cc8e531e9693)
+        ;
+
+        
+    
+    
+            var circle_marker_983e1b546816b0d985ad2a70fd2fcf0b = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_90bb16a8f0c64208ceb7307bea572056 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5a34ba5d36a1cb2bc34e16d1425cebdf = $(`<div id="html_5a34ba5d36a1cb2bc34e16d1425cebdf" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2024<br>Chemical: Copper compounds (N100)<br>Releases: nan lbs</div>`)[0];
+                popup_90bb16a8f0c64208ceb7307bea572056.setContent(html_5a34ba5d36a1cb2bc34e16d1425cebdf);
+            
+        
+
+        circle_marker_983e1b546816b0d985ad2a70fd2fcf0b.bindPopup(popup_90bb16a8f0c64208ceb7307bea572056)
+        ;
+
+        
+    
+    
+            var circle_marker_83b5a125f3ad0f06750b473355d0a37c = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_e367330f586e4e56f139707bd4cbf368 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fa24865c91230f0bc8cc0ba8578553e3 = $(`<div id="html_fa24865c91230f0bc8cc0ba8578553e3" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2024<br>Chemical: Manganese compounds (N450)<br>Releases: nan lbs</div>`)[0];
+                popup_e367330f586e4e56f139707bd4cbf368.setContent(html_fa24865c91230f0bc8cc0ba8578553e3);
+            
+        
+
+        circle_marker_83b5a125f3ad0f06750b473355d0a37c.bindPopup(popup_e367330f586e4e56f139707bd4cbf368)
+        ;
+
+        
+    
+    
+            var circle_marker_a1b0f5c907dae24371f040080e3d72f3 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_3da22c70c1082a17bf0a273cdd55fcf9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_61aad4066f7ac86b9b4840a3d50c8b37 = $(`<div id="html_61aad4066f7ac86b9b4840a3d50c8b37" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2024<br>Chemical: Phosphorus (yellow or white) (12185-10-3)<br>Releases: nan lbs</div>`)[0];
+                popup_3da22c70c1082a17bf0a273cdd55fcf9.setContent(html_61aad4066f7ac86b9b4840a3d50c8b37);
+            
+        
+
+        circle_marker_a1b0f5c907dae24371f040080e3d72f3.bindPopup(popup_3da22c70c1082a17bf0a273cdd55fcf9)
+        ;
+
+        
+    
+    
+            var circle_marker_048d6a4c6cd0271a803dfd8b22b62d63 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_bcffb86d5d65de9721583d1f5a9e7b52 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5571f09be3580ec31dccfcaea143ffa0 = $(`<div id="html_5571f09be3580ec31dccfcaea143ffa0" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2024<br>Chemical: Toluene (108-88-3)<br>Releases: nan lbs</div>`)[0];
+                popup_bcffb86d5d65de9721583d1f5a9e7b52.setContent(html_5571f09be3580ec31dccfcaea143ffa0);
+            
+        
+
+        circle_marker_048d6a4c6cd0271a803dfd8b22b62d63.bindPopup(popup_bcffb86d5d65de9721583d1f5a9e7b52)
+        ;
+
+        
+    
+    
+            var circle_marker_57bb3fb2a10d613c10be6446c2002ea2 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_0ca94bacb2433b96d6c11d99cee78c7c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_98aa0fa3f7cf6d5fbccfbdc1b49e6396 = $(`<div id="html_98aa0fa3f7cf6d5fbccfbdc1b49e6396" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2024<br>Chemical: Xylene (mixed isomers) (1330-20-7)<br>Releases: nan lbs</div>`)[0];
+                popup_0ca94bacb2433b96d6c11d99cee78c7c.setContent(html_98aa0fa3f7cf6d5fbccfbdc1b49e6396);
+            
+        
+
+        circle_marker_57bb3fb2a10d613c10be6446c2002ea2.bindPopup(popup_0ca94bacb2433b96d6c11d99cee78c7c)
+        ;
+
+        
+    
+    
+            var circle_marker_3ccfef17de53428d07139fdba733b3d5 = L.circleMarker(
+                [37.40977713, -120.7475324],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_efbee0cc26b5ebc500f862110a1c38b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6d8d2e2ebd2804310cf2c5f3f995a463 = $(`<div id="html_6d8d2e2ebd2804310cf2c5f3f995a463" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS COLLIER COMPLEX</b><br>Year: 2024<br>Chemical: Zinc compounds (N982)<br>Releases: nan lbs</div>`)[0];
+                popup_efbee0cc26b5ebc500f862110a1c38b6.setContent(html_6d8d2e2ebd2804310cf2c5f3f995a463);
+            
+        
+
+        circle_marker_3ccfef17de53428d07139fdba733b3d5.bindPopup(popup_efbee0cc26b5ebc500f862110a1c38b6)
+        ;
+
+        
+    
+    
+            var circle_marker_239ae87762bca3283d6defcd24b155f5 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_8129b90c0ecbb8b8b37cba5993fdec15 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5380969a47a6706a3b4f73b01a4706cf = $(`<div id="html_5380969a47a6706a3b4f73b01a4706cf" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2020<br>Chemical: 1,2,4-Trimethylbenzene (95-63-6)<br>Releases: nan lbs</div>`)[0];
+                popup_8129b90c0ecbb8b8b37cba5993fdec15.setContent(html_5380969a47a6706a3b4f73b01a4706cf);
+            
+        
+
+        circle_marker_239ae87762bca3283d6defcd24b155f5.bindPopup(popup_8129b90c0ecbb8b8b37cba5993fdec15)
+        ;
+
+        
+    
+    
+            var circle_marker_75a198d6477dd132db0af776eb6a5927 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_d967fe0fcbbadca15e5a371329bedc82 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f485e12d5e9e26a37a242e76c299ed7b = $(`<div id="html_f485e12d5e9e26a37a242e76c299ed7b" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2020<br>Chemical: Naphthalene (91-20-3)<br>Releases: nan lbs</div>`)[0];
+                popup_d967fe0fcbbadca15e5a371329bedc82.setContent(html_f485e12d5e9e26a37a242e76c299ed7b);
+            
+        
+
+        circle_marker_75a198d6477dd132db0af776eb6a5927.bindPopup(popup_d967fe0fcbbadca15e5a371329bedc82)
+        ;
+
+        
+    
+    
+            var circle_marker_8f1216862167efb4b1e7d84f36bf18e6 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_51bd67240912985b037846ec57374eeb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d6b6b1bb3564dfebb81efda9450774c9 = $(`<div id="html_d6b6b1bb3564dfebb81efda9450774c9" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2020<br>Chemical: Polycyclic aromatic compounds (N590)<br>Releases: nan lbs</div>`)[0];
+                popup_51bd67240912985b037846ec57374eeb.setContent(html_d6b6b1bb3564dfebb81efda9450774c9);
+            
+        
+
+        circle_marker_8f1216862167efb4b1e7d84f36bf18e6.bindPopup(popup_51bd67240912985b037846ec57374eeb)
+        ;
+
+        
+    
+    
+            var circle_marker_528d73178222e404252e026a245d4e60 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_1eb1a5bd8140cba1502fadf121ebaeab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9dbb438610e349043bcada9aad963672 = $(`<div id="html_9dbb438610e349043bcada9aad963672" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2020<br>Chemical: Toluene (108-88-3)<br>Releases: nan lbs</div>`)[0];
+                popup_1eb1a5bd8140cba1502fadf121ebaeab.setContent(html_9dbb438610e349043bcada9aad963672);
+            
+        
+
+        circle_marker_528d73178222e404252e026a245d4e60.bindPopup(popup_1eb1a5bd8140cba1502fadf121ebaeab)
+        ;
+
+        
+    
+    
+            var circle_marker_28288075112df1d271f429104917b984 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_2e1411647a543118b0ab33af7e1f70a2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7817f94ce07fcc375f4ad3f159daa501 = $(`<div id="html_7817f94ce07fcc375f4ad3f159daa501" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2020<br>Chemical: Xylene (mixed isomers) (1330-20-7)<br>Releases: nan lbs</div>`)[0];
+                popup_2e1411647a543118b0ab33af7e1f70a2.setContent(html_7817f94ce07fcc375f4ad3f159daa501);
+            
+        
+
+        circle_marker_28288075112df1d271f429104917b984.bindPopup(popup_2e1411647a543118b0ab33af7e1f70a2)
+        ;
+
+        
+    
+    
+            var circle_marker_ff52962190b0a6f7ff9fca4684131c2a = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_0617ea3716e2baaabc8564e02a3132b9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eb79c857a84018ba6ddcf0050ce40681 = $(`<div id="html_eb79c857a84018ba6ddcf0050ce40681" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2021<br>Chemical: 1,2,4-Trimethylbenzene (95-63-6)<br>Releases: nan lbs</div>`)[0];
+                popup_0617ea3716e2baaabc8564e02a3132b9.setContent(html_eb79c857a84018ba6ddcf0050ce40681);
+            
+        
+
+        circle_marker_ff52962190b0a6f7ff9fca4684131c2a.bindPopup(popup_0617ea3716e2baaabc8564e02a3132b9)
+        ;
+
+        
+    
+    
+            var circle_marker_152495562067ff3bbfd41f18d298154e = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_b8276871471647593c55ea263d575792 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a9e7b5dde7c584b64cd2a89b3ec3b2e = $(`<div id="html_9a9e7b5dde7c584b64cd2a89b3ec3b2e" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2021<br>Chemical: Naphthalene (91-20-3)<br>Releases: nan lbs</div>`)[0];
+                popup_b8276871471647593c55ea263d575792.setContent(html_9a9e7b5dde7c584b64cd2a89b3ec3b2e);
+            
+        
+
+        circle_marker_152495562067ff3bbfd41f18d298154e.bindPopup(popup_b8276871471647593c55ea263d575792)
+        ;
+
+        
+    
+    
+            var circle_marker_03f92f1850a8dffdc5a39ae78c87d099 = L.circleMarker(
+                [37.39086115, -120.7250794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_9b8d3cbdf06f9eb5e304d5b32f778378 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_71aee8bcc4d6a656d70e559143767091 = $(`<div id="html_71aee8bcc4d6a656d70e559143767091" style="width: 100.0%; height: 100.0%;"><b>FOSTER FARMS LIVINGSTON COMPLEX</b><br>Year: 2021<br>Chemical: Xylene (mixed isomers) (1330-20-7)<br>Releases: nan lbs</div>`)[0];
+                popup_9b8d3cbdf06f9eb5e304d5b32f778378.setContent(html_71aee8bcc4d6a656d70e559143767091);
+            
+        
+
+        circle_marker_03f92f1850a8dffdc5a39ae78c87d099.bindPopup(popup_9b8d3cbdf06f9eb5e304d5b32f778378)
+        ;
+
+        
+    
+    
+            var circle_marker_a910573cfad06c9cf4f7d7e54393de8b = L.circleMarker(
+                [37.30067789, -120.6752784],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_8115f4e92cb3ee2140dc999c6a428bba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac8029b83326dbb2b85000af137a0e0c = $(`<div id="html_ac8029b83326dbb2b85000af137a0e0c" style="width: 100.0%; height: 100.0%;"><b>GALLO CHEESE PLANT</b><br>Year: 2020<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: nan lbs</div>`)[0];
+                popup_8115f4e92cb3ee2140dc999c6a428bba.setContent(html_ac8029b83326dbb2b85000af137a0e0c);
+            
+        
+
+        circle_marker_a910573cfad06c9cf4f7d7e54393de8b.bindPopup(popup_8115f4e92cb3ee2140dc999c6a428bba)
+        ;
+
+        
+    
+    
+            var circle_marker_aeb893c824a1e006e10d911add620932 = L.circleMarker(
+                [37.30067789, -120.6752784],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_d03cb2b6a01db5d979cd1c7011581fbd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_40ba1f0298c3ee011a39ae1656ea562d = $(`<div id="html_40ba1f0298c3ee011a39ae1656ea562d" style="width: 100.0%; height: 100.0%;"><b>GALLO CHEESE PLANT</b><br>Year: 2020<br>Chemical: Nitric acid (7697-37-2)<br>Releases: nan lbs</div>`)[0];
+                popup_d03cb2b6a01db5d979cd1c7011581fbd.setContent(html_40ba1f0298c3ee011a39ae1656ea562d);
+            
+        
+
+        circle_marker_aeb893c824a1e006e10d911add620932.bindPopup(popup_d03cb2b6a01db5d979cd1c7011581fbd)
+        ;
+
+        
+    
+    
+            var circle_marker_c20a4f9dba3254d9fcee24b29e304e71 = L.circleMarker(
+                [37.30067789, -120.6752784],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_af0388c72f4262682ed5953251e11982 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cb793c84a845f5c88cc25066be610643 = $(`<div id="html_cb793c84a845f5c88cc25066be610643" style="width: 100.0%; height: 100.0%;"><b>GALLO CHEESE PLANT</b><br>Year: 2021<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: nan lbs</div>`)[0];
+                popup_af0388c72f4262682ed5953251e11982.setContent(html_cb793c84a845f5c88cc25066be610643);
+            
+        
+
+        circle_marker_c20a4f9dba3254d9fcee24b29e304e71.bindPopup(popup_af0388c72f4262682ed5953251e11982)
+        ;
+
+        
+    
+    
+            var circle_marker_77cbd278395d68d61e9d33bb7d3058b7 = L.circleMarker(
+                [37.30067789, -120.6752784],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_a5c4e65ff5b4b591645809c1b2ef0a11 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_17311f56242eeba0d5b4d83cf4da4a7b = $(`<div id="html_17311f56242eeba0d5b4d83cf4da4a7b" style="width: 100.0%; height: 100.0%;"><b>GALLO CHEESE PLANT</b><br>Year: 2021<br>Chemical: Nitric acid (7697-37-2)<br>Releases: nan lbs</div>`)[0];
+                popup_a5c4e65ff5b4b591645809c1b2ef0a11.setContent(html_17311f56242eeba0d5b4d83cf4da4a7b);
+            
+        
+
+        circle_marker_77cbd278395d68d61e9d33bb7d3058b7.bindPopup(popup_a5c4e65ff5b4b591645809c1b2ef0a11)
+        ;
+
+        
+    
+    
+            var circle_marker_9eba26b935c9720867a243c6a33113d9 = L.circleMarker(
+                [37.30067789, -120.6752784],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_0a95dd55c63f2c843085ff84f240bb0a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e4b89924c83b0cc6804c73a18a7242fb = $(`<div id="html_e4b89924c83b0cc6804c73a18a7242fb" style="width: 100.0%; height: 100.0%;"><b>GALLO CHEESE PLANT</b><br>Year: 2022<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: nan lbs</div>`)[0];
+                popup_0a95dd55c63f2c843085ff84f240bb0a.setContent(html_e4b89924c83b0cc6804c73a18a7242fb);
+            
+        
+
+        circle_marker_9eba26b935c9720867a243c6a33113d9.bindPopup(popup_0a95dd55c63f2c843085ff84f240bb0a)
+        ;
+
+        
+    
+    
+            var circle_marker_3913a66a584d4e5e79319c6b7870f082 = L.circleMarker(
+                [37.30067789, -120.6752784],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_716556c80daf8865f977f74f7ea8c3da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_24894c1425fb9a10f9e9465564fb5813 = $(`<div id="html_24894c1425fb9a10f9e9465564fb5813" style="width: 100.0%; height: 100.0%;"><b>GALLO CHEESE PLANT</b><br>Year: 2022<br>Chemical: Nitric acid (7697-37-2)<br>Releases: nan lbs</div>`)[0];
+                popup_716556c80daf8865f977f74f7ea8c3da.setContent(html_24894c1425fb9a10f9e9465564fb5813);
+            
+        
+
+        circle_marker_3913a66a584d4e5e79319c6b7870f082.bindPopup(popup_716556c80daf8865f977f74f7ea8c3da)
+        ;
+
+        
+    
+    
+            var circle_marker_2743dea86cecf62c8d76c2083274947e = L.circleMarker(
+                [37.30067789, -120.6752784],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_19bffe3bd642954614c418ca231c48fd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_83dac895bf8a03496e15446ef5f3927f = $(`<div id="html_83dac895bf8a03496e15446ef5f3927f" style="width: 100.0%; height: 100.0%;"><b>GALLO CHEESE PLANT</b><br>Year: 2023<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: nan lbs</div>`)[0];
+                popup_19bffe3bd642954614c418ca231c48fd.setContent(html_83dac895bf8a03496e15446ef5f3927f);
+            
+        
+
+        circle_marker_2743dea86cecf62c8d76c2083274947e.bindPopup(popup_19bffe3bd642954614c418ca231c48fd)
+        ;
+
+        
+    
+    
+            var circle_marker_24e3c6d107eebee5368f34b7cf5a55bc = L.circleMarker(
+                [37.30067789, -120.6752784],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_c8db50d5ad01c94d03ba82f7f25d7ddc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5510a26396da8c66e28f0911687a2c4f = $(`<div id="html_5510a26396da8c66e28f0911687a2c4f" style="width: 100.0%; height: 100.0%;"><b>GALLO CHEESE PLANT</b><br>Year: 2023<br>Chemical: Nitric acid (7697-37-2)<br>Releases: nan lbs</div>`)[0];
+                popup_c8db50d5ad01c94d03ba82f7f25d7ddc.setContent(html_5510a26396da8c66e28f0911687a2c4f);
+            
+        
+
+        circle_marker_24e3c6d107eebee5368f34b7cf5a55bc.bindPopup(popup_c8db50d5ad01c94d03ba82f7f25d7ddc)
+        ;
+
+        
+    
+    
+            var circle_marker_82e9c0c2e5e34136f8b52ba09b6a0dae = L.circleMarker(
+                [37.30067789, -120.6752784],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_8707e62a4f8d8778874511a9d33a2456 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_652c98768ddcc4d0264e8baea01f8c13 = $(`<div id="html_652c98768ddcc4d0264e8baea01f8c13" style="width: 100.0%; height: 100.0%;"><b>GALLO CHEESE PLANT</b><br>Year: 2024<br>Chemical: Nitrate compounds (water dissociable) (N511)<br>Releases: nan lbs</div>`)[0];
+                popup_8707e62a4f8d8778874511a9d33a2456.setContent(html_652c98768ddcc4d0264e8baea01f8c13);
+            
+        
+
+        circle_marker_82e9c0c2e5e34136f8b52ba09b6a0dae.bindPopup(popup_8707e62a4f8d8778874511a9d33a2456)
+        ;
+
+        
+    
+    
+            var circle_marker_4c31a6e6c226bdc675c5110245dc5c0b = L.circleMarker(
+                [37.30067789, -120.6752784],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_f4be256f60bb2bf630c75830d853d376 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c1076fbdf1f4d9c5867aa9b348117aab = $(`<div id="html_c1076fbdf1f4d9c5867aa9b348117aab" style="width: 100.0%; height: 100.0%;"><b>GALLO CHEESE PLANT</b><br>Year: 2024<br>Chemical: Nitric acid (7697-37-2)<br>Releases: nan lbs</div>`)[0];
+                popup_f4be256f60bb2bf630c75830d853d376.setContent(html_c1076fbdf1f4d9c5867aa9b348117aab);
+            
+        
+
+        circle_marker_4c31a6e6c226bdc675c5110245dc5c0b.bindPopup(popup_f4be256f60bb2bf630c75830d853d376)
+        ;
+
+        
+    
+    
+            var circle_marker_fd2d7bef670332b7e1c508f8340732dd = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_62cbfdc217586f2827d506a2d86ea275 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_789304c4e91630fd7dac7ad233d1ba09 = $(`<div id="html_789304c4e91630fd7dac7ad233d1ba09" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2022<br>Chemical: Chlorine dioxide (10049-04-4)<br>Releases: nan lbs</div>`)[0];
+                popup_62cbfdc217586f2827d506a2d86ea275.setContent(html_789304c4e91630fd7dac7ad233d1ba09);
+            
+        
+
+        circle_marker_fd2d7bef670332b7e1c508f8340732dd.bindPopup(popup_62cbfdc217586f2827d506a2d86ea275)
+        ;
+
+        
+    
+    
+            var circle_marker_ec4ce7aed5f01554c7c0c923123db84a = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_a73ca7aaeb69df14350e300f7688cf0c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e52348730cba5066950446f35df2b265 = $(`<div id="html_e52348730cba5066950446f35df2b265" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2022<br>Chemical: Peracetic acid (79-21-0)<br>Releases: nan lbs</div>`)[0];
+                popup_a73ca7aaeb69df14350e300f7688cf0c.setContent(html_e52348730cba5066950446f35df2b265);
+            
+        
+
+        circle_marker_ec4ce7aed5f01554c7c0c923123db84a.bindPopup(popup_a73ca7aaeb69df14350e300f7688cf0c)
+        ;
+
+        
+    
+    
+            var circle_marker_f21455676573b0b1ad73436895487c87 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_a7832889d59c1f6e57c1d574ad0ee332 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b3ab59afa832bee29013d2601b60b0a = $(`<div id="html_3b3ab59afa832bee29013d2601b60b0a" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2023<br>Chemical: Chlorine dioxide (10049-04-4)<br>Releases: nan lbs</div>`)[0];
+                popup_a7832889d59c1f6e57c1d574ad0ee332.setContent(html_3b3ab59afa832bee29013d2601b60b0a);
+            
+        
+
+        circle_marker_f21455676573b0b1ad73436895487c87.bindPopup(popup_a7832889d59c1f6e57c1d574ad0ee332)
+        ;
+
+        
+    
+    
+            var circle_marker_bc9a51c95845754b5ff0568f8d253705 = L.circleMarker(
+                [37.4182394, -120.8500351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_2a6014fbcb815edd2a9bed5314a14919 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9f5b123bdd60d009a512ff56f868f552 = $(`<div id="html_9f5b123bdd60d009a512ff56f868f552" style="width: 100.0%; height: 100.0%;"><b>HILMAR CHEESE CO</b><br>Year: 2024<br>Chemical: Chlorine dioxide (10049-04-4)<br>Releases: nan lbs</div>`)[0];
+                popup_2a6014fbcb815edd2a9bed5314a14919.setContent(html_9f5b123bdd60d009a512ff56f868f552);
+            
+        
+
+        circle_marker_bc9a51c95845754b5ff0568f8d253705.bindPopup(popup_2a6014fbcb815edd2a9bed5314a14919)
+        ;
+
+        
+    
+    
+            var circle_marker_5f5423d80fbde2475993091fd3cde23b = L.circleMarker(
+                [37.45743408, -120.5953438],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+    
+        var popup_6d3184c558df7c37c9c1d9d8159206b8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3cdf552d5e546e9b06b4c1a448232538 = $(`<div id="html_3cdf552d5e546e9b06b4c1a448232538" style="width: 100.0%; height: 100.0%;"><b>SANTA FE MATERIALS WINTON PLANT</b><br>Year: 2023<br>Chemical: Polycyclic aromatic compounds (N590)<br>Releases: nan lbs</div>`)[0];
+                popup_6d3184c558df7c37c9c1d9d8159206b8.setContent(html_3cdf552d5e546e9b06b4c1a448232538);
+            
+        
+
+        circle_marker_5f5423d80fbde2475993091fd3cde23b.bindPopup(popup_6d3184c558df7c37c9c1d9d8159206b8)
+        ;
+
+        
+    
+    
+            tile_layer_0ea7009b81e03fad8edb2dde823bee25.addTo(map_a93e2a61007ecbb01beec5857673b4a0);
+        
+</script>
+</html>
